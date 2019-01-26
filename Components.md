@@ -5,4 +5,7 @@ A propeller is a type of fan that transmits power by converting rotational motio
 ### 2. Battery:
 It provides specific energy where all the components are powered. 
 ### 3. Motors:
+A DC motor is used that converts the energy supplied to it by the battery into a rotational motion that is used by the propeller.
+### 4. Electronic Speed Controller (ESC)
+
  
