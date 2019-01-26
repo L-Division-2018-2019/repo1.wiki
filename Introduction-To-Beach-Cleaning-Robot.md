@@ -1,1 +1,16 @@
-Beach
+# Beach Cleaning Robot
+### Robot:
+A Robot is a machine that is programmed to carry out complex series of actions automatically that can be used to carry out various tasks, for the progress & betterment of Mankind along with the Environment. 
+
+***
+
+## The Identified Problem 
+### Plastic in Rivers and Oceans a Growing Concern!
+![](https://kmtrd4eo9k32mn16817ju04r-wpengine.netdna-ssl.com/wp-content/uploads/2018/04/colourbox9052555plastsppel.jpg)
+                                                     Fig 1.
+The plastic in rivers and oceans is a complex problem in our eco-system. This situation is quiet disturbing & is needed to be solved. The plastic which is disposed into the water bodies is a great threat to the survival of many species of organisms as well as a threat to the man-kind as these waste produce toxic chemicals which makes the fresh water toxic as well. 
+In order to solve such a complex problem we need 
+   1. Stop disposing Waste into the water.
+   2. Bring about awareness about the risk of water pollution.
+   3. Pollutants should be converted into non toxic substances by treatment.
+   4. Using modern technology to remove Plastic and other elements from the surface of water.   
