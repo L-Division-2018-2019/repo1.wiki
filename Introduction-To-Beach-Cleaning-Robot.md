@@ -1,6 +1,6 @@
 # Beach Cleaning Robot
 ### Robot:
-A Robot is a machine that is programmed to carry out complex series of actions automatically that can be used to carry out various tasks, for the progress and betterment of Mankind along with the Environment. 
+A Robot is a machine that is programmed to perform complex series of actions automatically that can be used to carry out various tasks, for the progress and betterment of Mankind along with the Environment. 
 
 ***
 
