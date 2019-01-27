@@ -19,9 +19,10 @@ Which consists of
 2. The fan
 3. Particulate filter 
 4. The activated carbon filters
-5. on/off switch.[2]
-Heap filters
-Assembly
+5. on/off switch. [2]
+
+Heap filters.
+Assembly.
 There may only be five components that require assembly that is casing,fan,particulate filter,carbon filter and on/off switch There are few components in this purifier for this reason they are usually bench assembled.[2]
 
 ### 3.Vacuum cleaner 
@@ -32,6 +33,6 @@ There may only be five components that require assembly that is casing,fan,parti
 2.  Power head
 3.  Brusgroller
 4.  Attachments
-5.  control module
-6.  belt
-7. switch [3]
+5.  Control module
+6.  Belt
+7.  Switch. [3]
