@@ -1,1 +1,6 @@
-Welcome to the repo1 wiki!
+`// Sort pages (control shift s)
+
+// Sort the pages using the
+var sortDescriptor = [[NSSortDescriptor alloc] initWithKey:@"name" ascending:true];
+var sortDescriptors = [NSArray arrayWithObject:sortDescriptor];
+[[[[doc documentData] pages] array] sortUsingDescriptors:sortDescriptors];`
