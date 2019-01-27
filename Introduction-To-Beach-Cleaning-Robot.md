@@ -17,3 +17,7 @@ In order to solve such a complex problem we need to
    2. Bring about awareness about the risk of water pollution.
    3. Convert pollutants into non-toxic substances by treatment.
    4. Use modern technology(Robots) to remove Plastic and other elements from the surface of water.   
+
+***
+### Information Sources: 
+Searching through various Books available online, Browsing through Internet, News letters, Magazines, Articles, Project reports, Journals, YouTube and many other Educational Websites.  
