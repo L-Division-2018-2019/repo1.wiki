@@ -3,23 +3,24 @@
 * Purifiers that we use ensures that we get clean and safe drinking water. There are different types of filtration processes such as Reverse osmosis water filtration and ultra filtration(UF). [1]
 ![](https://www.kent.co.in/blog/wp-content/uploads/2016/12/how-ro-purifier-works.png)
 
-* reverse osmosis: Involves simple water filteration.[1]
- ->pre filters
+* Reverse Osmosis: Involves simple water filtration.[1]
+ ->Pre filters
  Reverse osmosis membrane
-https://www.kent.co.in/blog/wp-content/uploads/2016/12/RO-Membrane-256x300.jpg
-  
-* storage tank:the storage capcity of the purifyer differs.Which is the reason why you need to check the usage before making the final desicion.[1]
 
-* Drain line: the drain line is used to drain out the waste water which consists of dirt and other contaminants.[1]
+![](https://www.kent.co.in/blog/wp-content/uploads/2016/12/RO-Membrane-256x300.jpg)
+  
+* Storage tank:The storage capacity of the purifier differs which is the reason why we need to check the usage before making the final decision.[1]
+
+* Drain line: The drain line is used to drain out the waste water which consists of dirt and other contaminants.[1]
 
 ### 2. Air cleaning robot
 Which consists of 
-1:The case
-2:The fan
-3:Particulate filter 
-4:The activated carbon filters
-5:on/off switch.[2]
- Heap filters
+1. The case
+2. The fan
+3. Particulate filter 
+4. The activated carbon filters
+5. on/off switch.[2]
+Heap filters
 Assembly
 There may only be five components that require assembly that is casing,fan,particulate filter,carbon filter and on/off switch There are few components in this purifier for this reason they are usually bench assembled.[2]
 
@@ -31,6 +32,6 @@ There may only be five components that require assembly that is casing,fan,parti
 2.  Power head
 3.  Brusgroller
 4.  Attachments
-5.  controll module
+5.  control module
 6.  belt
-7. switch.[3]
+7. switch [3]
