@@ -1,0 +1,37 @@
+1.water cleaning bot
+ Aquaguard
+ ->purifyers that we use ensures that we get clean and safe drinking water.There are different types of filteration processes such as Reverse osmosis water filteration and ultra filteration(uf).[1]
+https://www.kent.co.in/blog/wp-content/uploads/2016/12/how-ro-purifier-works.png
+
+reverse osmosis: Involves simple water filteration.[1]
+ ->pre filters
+ Reverse osmosis membrane
+https://www.kent.co.in/blog/wp-content/uploads/2016/12/RO-Membrane-256x300.jpg
+  
+->storage tank:the storage capcity of the purifyer differs.Which is the reason why you need to check the usage before making the final desicion.[1]
+
+->Drain line: the drain line is used to drain out the waste water which consists of dirt and other contaminants.[1]
+
+2->Air cleaning robot
+Which consists of 
+1:The case
+2:The fan
+3:Particulate filter 
+4:The activated carbon filters
+5:on/off switch.[2]
+ Heap filters
+Assembly
+There may only be five components that require assembly that is casing,fan,particulate filter,carbon filter abd on/off switch There are few components in this purifyer for this reason they are usually bench assembled.[2]
+
+3.Vacuum cleaner 
+Motor strength is a determining factor of a vacuum cleaner's suction power and performance
+The motor is attached to a fan that forces air through the exhaust port.[3]
+
+->Some of its parts are
+1:House
+2:Power head
+3:Brusgroller
+4:Attachments
+5:controll module
+6:belt
+7:switch.[3]
