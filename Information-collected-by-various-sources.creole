@@ -1,7 +1,10 @@
-| Sl.No.| Components or Parts used        |      Mechanism/working Principles used      | Links|
-|       |  Electronic |  Mechanical       |                                             |      |
-| 1.    |             |                   |                                             |      |
-| 2.    |             |                   |                                             |      |
-| 3.    |             |                   |                                             |      |
-| 4.    |             |                   |                                             |      |
-| 5.    |             |                   |                                             |      |
+###  Information Collected by various Sources 
+                                     Table 1
+| Sl.No.| Components or  Parts used      |       Mechanism/working Principles used     | Links|
+|       ||           |                  ||                                             |      |
+|       ||Electronic |    Mechanical    ||                                             |      |
+| 1.    ||           |                  ||                                             |      |
+| 2.    ||           |                  ||                                             |      |
+| 3.    ||           |                  ||                                             |      |
+| 4.    ||           |                  ||                                             |      |
+| 5.    ||           |                  ||                                             |      |
