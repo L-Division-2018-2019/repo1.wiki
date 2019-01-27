@@ -1,4 +1,4 @@
-1.water cleaning bot
+### 1.water cleaning bot
  Aquaguard
  ->purifyers that we use ensures that we get clean and safe drinking water.There are different types of filteration processes such as Reverse osmosis water filteration and ultra filteration(uf).[1]
 https://www.kent.co.in/blog/wp-content/uploads/2016/12/how-ro-purifier-works.png
