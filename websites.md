@@ -1,1 +1,0 @@
-https://www.asme.org/engineering-topics/articles/robotics/remote-robot-cleans-trash-water
