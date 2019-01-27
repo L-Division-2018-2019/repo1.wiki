@@ -4,8 +4,7 @@
 ![](https://www.kent.co.in/blog/wp-content/uploads/2016/12/how-ro-purifier-works.png)
 
 * Reverse Osmosis: Involves simple water filtration.[1]
- ->Pre filters
- Reverse osmosis membrane
+ * Pre filters: Reverse osmosis membrane
 
 ![](https://www.kent.co.in/blog/wp-content/uploads/2016/12/RO-Membrane-256x300.jpg)
   
