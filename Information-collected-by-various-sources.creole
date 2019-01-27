@@ -1,4 +1,4 @@
-| Sl.No.| Components   or     Parts used  |      Mechanism/working Principles used      | Links|
+| Sl.No.| Components or Parts used        |      Mechanism/working Principles used      | Links|
 |       |  Electronic |  Mechanical       |                                             |      |
 | 1.    |             |                   |                                             |      |
 | 2.    |             |                   |                                             |      |
