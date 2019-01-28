@@ -1,4 +1,4 @@
-### Some of the websites which we used to gather information are
+### Some of the websites which we used to gather information are:
 *  Trash Cleaning Robot
 
 https://www.kickstarter.com/projects/1996859969/trash-cleaning-robot-controlled-by-you
