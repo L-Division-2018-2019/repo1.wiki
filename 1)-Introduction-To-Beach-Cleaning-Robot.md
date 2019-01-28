@@ -12,7 +12,7 @@ A Robot is a machine that is programmed to perform complex series of actions aut
 
 * The plastic in rivers and oceans is a complex problem in our eco-system. This situation is quiet disturbing and is needed to be solved. The plastic which is disposed into the water bodies is a great threat to the survival of many species of organisms as well as a threat to the man-kind as these waste produce toxic chemicals which makes the fresh water toxic as well.
  
-In order to solve such a complex problem we need to
+* In order to solve such a complex problem we need to
    1. Stop disposing waste into the water.
    2. Bring about awareness about the risk of water pollution.
    3. Convert pollutants into non-toxic substances by treatment.
