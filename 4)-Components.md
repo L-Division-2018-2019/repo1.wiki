@@ -1,7 +1,7 @@
 # Water Cleaning Bot:
 ![](https://s3-ap-southeast-1.amazonaws.com/assets.skyfilabs.com/images/blog/water-cleaning-boat.jpg)
 
-                                                     Fig 1.
+                                                     Fig 5.
 ## The components needed for this project are as follows: 
 ### 1. Propeller: 
 A propeller is a type of fan that transmits power by converting rotational motion into thrust to push the boat forward. 
