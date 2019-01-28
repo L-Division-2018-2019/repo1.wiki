@@ -8,7 +8,7 @@ A Robot is a machine that is programmed to perform complex series of actions aut
 ### Plastic in Rivers and Oceans a Growing Concern!
 ![](https://kmtrd4eo9k32mn16817ju04r-wpengine.netdna-ssl.com/wp-content/uploads/2018/04/colourbox9052555plastsppel.jpg)
 
-                                                         Fig 1.
+                                                     Fig 1.
 
 The plastic in rivers and oceans is a complex problem in our eco-system. This situation is quiet disturbing and is needed to be solved. The plastic which is disposed into the water bodies is a great threat to the survival of many species of organisms as well as a threat to the man-kind as these waste produce toxic chemicals which makes the fresh water toxic as well.
  
