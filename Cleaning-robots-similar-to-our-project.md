@@ -19,10 +19,9 @@ Which consists of
 3. Particulate filter 
 4. The activated carbon filters
 5. on/off switch. [2]
-
-Heap filters.
-Assembly.
-There may only be five components that require assembly that is casing,fan,particulate filter,carbon filter and on/off switch There are few components in this purifier for this reason they are usually bench assembled.[2]
+6. Heap filters.
+7. Assembly.
+There may only be five components that require assembly that is casing,fan,particulate filter,carbon filter and on/off switch.There are few components in this purifier for this reason they are usually bench assembled.[2]
 
 ### 3.Vacuum cleaner 
 * Motor strength is a determining factor of a vacuum cleaner's suction power and performance. 
