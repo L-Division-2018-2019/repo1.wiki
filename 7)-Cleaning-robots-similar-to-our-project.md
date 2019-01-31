@@ -16,25 +16,3 @@
 
 * Drain line: The drain line is used to drain out the waste water which consists of dirt and other contaminants.[5]
 
-### 2. Air cleaning robot
-Which consists of 
-1. The case
-2. The fan
-3. Particulate filter 
-4. The activated carbon filters
-5. on/off switch. 
-6. Heap filters.
-7. Assembly. 
-There may only be five components that require assembly that is casing,fan,particulate filter,carbon filter and on/off switch.There are few components in this purifier for this reason they are usually bench assembled.[6]
-
-### 3.Vacuum cleaner 
-* Motor strength is a determining factor of a vacuum cleaner's suction power and performance. 
-* The motor is attached to a fan that forces air through the exhaust port.
-* Some of its parts are
-1.  House
-2.  Power head
-3.  Brusgroller
-4.  Attachments
-5.  Control module
-6.  Belt
-7.  Switch. [7]
