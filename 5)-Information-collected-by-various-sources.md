@@ -2,7 +2,7 @@
 <tr>
 <th>Sl.no</th>
 <th>Components or parts</th>
-<th>mechanism/working principle identified</th>
+<th>mechanism/Working Principle Identified</th>
 </tr>
 <tr>
 <td></td>
