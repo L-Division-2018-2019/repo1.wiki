@@ -1,0 +1,12 @@
+{{{<table style="width:100%">
+<tr>
+<th></th>
+</tr>
+<tr>
+<td></td>
+</tr>
+<tr>
+<td></td>
+</tr>
+</table>
+}}}
