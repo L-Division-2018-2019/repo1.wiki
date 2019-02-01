@@ -14,7 +14,9 @@
 <tr>
 <td>1</td>
 <td>DC Motor </td>
-<td>Works on the principle of </td>
-<td> </td>
+<td>Working Principle: A current carrying conductor when placed in magnetic field experiences mechanical force </td>
+<td>
+
+</td>
 </tr>
 </table>
