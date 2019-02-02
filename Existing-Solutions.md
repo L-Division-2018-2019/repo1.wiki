@@ -1,5 +1,5 @@
 ##  Some of the existing solutions to the problem are as follows: 
-### 1. Water cleaning boat.  (2018)
+### 1. Water Cleaning Boat (2018)
 ![](https://i.ytimg.com/vi/fqd_RcD49ME/maxresdefault.jpg)
                                                             
                                               Fig. 4
@@ -8,7 +8,7 @@
 
 ***
 
-### 2. Robotic Vacuum Machine. (2016-17)
+### 2. Robotic Vacuum Machine (2016-17)
 ![](http://www.bluebird-electric.net/oceanography/Ocean_Plastic_International_Rescue/Ocean_Rescue_International_Pictures/seavax-tank-testing-pv-panels-tracking.jpg)
 
                                                Fig. 5 
@@ -17,7 +17,7 @@
 
 ***
 
-### 3. A Robot by Mumbai Students. (2017)
+### 3. A Robot by Mumbai Students (2017)
 ![](https://cdn.dnaindia.com/sites/default/files/styles/full/public/2017/03/23/558897-vesit.jpg)
 
                                                 Fig. 6 
