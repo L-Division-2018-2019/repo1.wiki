@@ -3,9 +3,9 @@
 <table style="Width=100%">
 <tr>
 <th>Sl no.</th>
-<th>Objective</th>
-<th>Function</th>
-<th>Constraint</th>
+<th>Question</th>
+<th>Answers</th>
+<th>Category</th>
 </tr>
 <tr>
 <td>1</td>
