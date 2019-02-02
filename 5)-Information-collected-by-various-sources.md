@@ -26,10 +26,18 @@
 <tr>
 <td>3<\td>
 <td>Propeller<\td>
-<td>The propeller is made up of light material that has a revolving shaft that is connected to the motor. As the motor is powered the propeller starts moving which pushes the machine in forward direction <\td>
-<td><\td>
+<td>The propeller is made up of light material such as polyform that has a revolving shaft that is connected to the motor. As the motor is powered the propeller starts moving which pushes the machine in forward direction <\td>
+<td>
+https://www.skyfilabs.com/project-ideas/water-cleaning-boat
+<\td>
 <\tr>
 <tr>
 <td>4<\td>
+<td>ESC<\td>
+<td>A electronic circuit that is used to vary speed of servo motors and helps the device to move in one particular direction<\td>
+<td>[ESC](https://www.skyfilabs.com/project-ideas/water-cleaning-boat)<\td>
+<\tr>
+<tr>
+<td><\td>
 <\tr>
 </table>
