@@ -4,4 +4,4 @@
 
                                              Fig.8
 
-* Several companies offer huge equipment to fish out garbage from River, Lakes and Harbors. A larger boat can also be used for Rivers and oceans. The waste from the surface of the water is being collected using fishing nets and huge containers.
+* Several companies offer huge equipment to fish out garbage from River, Lakes and Harbors. A larger boat can also be used for Rivers and oceans. The waste from the surface of the water is being collected using fishing nets and huge containers. [9] 
