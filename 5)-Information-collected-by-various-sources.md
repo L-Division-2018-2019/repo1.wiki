@@ -1,4 +1,4 @@
-                                     Table 1 Information Collected By Various Sources 
+                                   Table 1 Information Collected By Various Sources 
 <table style="width:100%">
 <tr>
 <th>Sl.no</th>
