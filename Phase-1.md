@@ -46,7 +46,7 @@
 <td>7</td>
 <td>What should be the dimensions of the Robot?</td>
 <td>The dimensions of the Robot should not exceed a length of  </td>
-<tr>Constraint</tr>
+<td>Constraint</td>
 </tr>
 
 </tr>
