@@ -27,5 +27,12 @@
 </tr>
 <tr>
 <td>4</td>
-
+<td>How much will the Robot cost?</td>
+<td></td>
+<td>Constraint</td>
+</tr>
+<td>5</td>
+<td>How long the Robot should work?</td>
+<td>It should work between a range of 2 to 3 hours before undumping the waste collected by it </td>
+<td>Constraint</td>
 </tr>
