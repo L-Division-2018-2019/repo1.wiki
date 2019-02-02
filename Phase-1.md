@@ -11,7 +11,7 @@
 <td>1</td>
 <td>How can the machine Fish out waste from surface of water?</td>
 <td>With the help of a fishing net or a conveyor belt</td>
-<td>The machine should work for 3 hours without stopping</td>
+<td>Objective</td>
 </tr>
 <tr>
 <td>2</td>
