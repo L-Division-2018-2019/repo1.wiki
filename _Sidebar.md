@@ -12,4 +12,4 @@
 
 **Phase**
 
-* 
+* [Phase 1](https://github.com/L-Division-2018-2019/repo1/wiki/Phase-1)
