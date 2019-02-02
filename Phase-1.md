@@ -3,7 +3,7 @@
 <table style="Width=100%">
 <tr>
 <th>Sl no.</th>
-<th>Question</th>
+<th>Questions</th>
 <th>Answers</th>
 <th>Category</th>
 </tr>
