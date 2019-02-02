@@ -27,3 +27,7 @@ https://makezine.com/2016/05/20/learnings-robot-shoreline/
 
 https://www.popsci.com/waste-shark-is-garbage-collecting-sea-drone
 
+
+***
+
+
