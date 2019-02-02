@@ -38,15 +38,14 @@
 </tr>
 <tr>
 <td>6</td>
-<td>How will the Robot move?</td>
-<td>The Robot will be controlled by the user and will move in any direction given by the user</td>
-<td>Function</td>
-</tr>
-<tr>
-<td>7</td>
 <td>What should be the dimensions of the Robot?</td>
 <td>The dimensions of the Robot should not exceed a length of  </td>
 <td>Constraint</td>
 </tr>
-
+<tr>
+<td>7</td>
+<td>How will the Robot move?</td>
+<td>The Robot will be controlled by the user and will move in any direction given by the user</td>
+<td>Function</td>
+</tr>
 </tr>
