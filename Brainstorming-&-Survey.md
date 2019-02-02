@@ -1,4 +1,4 @@
-                                                 Table 2. Survey 
+                                              Table 2. Survey 
 <table style="width=100%">
 <tr>
 <td></td>
