@@ -19,16 +19,21 @@ https://robohub.org/garbage-collecting-aqua-drones-and-jellyfish-filters-for-cle
 
 http://www.dronyx.com/solarino-beach-cleaner-robot/
 
-* Beach cleaning robot
+* Beach Cleaning robot
 
 https://makezine.com/2016/05/20/learnings-robot-shoreline/
 
-* waste shark
+* Waste shark
 
 https://www.popsci.com/waste-shark-is-garbage-collecting-sea-drone
 
 * Wikipedia
 
+https://www.wikipedia.org/
+
+* YouTube
+
+https://www.youtube.com/
 ***
 
 
