@@ -15,9 +15,9 @@
 </tr>
 <tr>
 <td>2</td>
-<td>Collect the waste and store it in a waste container</td>
-<td>It should move around in any direction instructed by the user</td>
-<td>It should be Eco-Friendly</td>
+<td>Where should the Collected waste be stored?</td>
+<td>The collected waste should be stored in a container </td>
+<td>Objective</td>
 </tr>
 <tr>
 <td>3</td>
