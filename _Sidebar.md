@@ -6,7 +6,7 @@
 * [Components](https://github.com/L-Division-2018-2019/repo1/wiki/Components)
 * [Information Collected By Various Sources]( https://github.com/L-Division-2018-2019/repo1/wiki/Information-collected-by-various-sources)
 * [Direct Solutions](https://github.com/L-Division-2018-2019/repo1/wiki/Direct-Solution)
-* [Cleaning Robots Similar To Our Project](https://github.com/L-Division-2018-2019/repo1/wiki/Cleaning-robots-similar-to-our-project)
+* [Cleaning Mechanisms Similar To Our Project](https://github.com/L-Division-2018-2019/repo1/wiki/Cleaning-mechanisms-helpful-for-our-project)
 * [Cost Estimation](https://github.com/L-Division-2018-2019/repo1/wiki/Cost-Estimation-for-Existing-Solution)
 * [Citations](https://github.com/L-Division-2018-2019/repo1/wiki/Citations)
 
