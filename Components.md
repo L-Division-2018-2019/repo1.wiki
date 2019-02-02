@@ -12,6 +12,6 @@ A DC motor is used that converts the energy supplied to it by the battery into a
 ### 4. Electronic Speed Controller (ESC):
 An ESC is used to control the speed of the motor and is also used to stop the moving boat.
 ### 5. A Robotic Arm:
-The arm can collect the waste off the surface of the water and put it back in the storage basket positioneed at the back of the boat with the help of a DC motor. 
+The arm can collect the waste off the surface of the water and put it back in the storage basket positioneed at the back of the boat with the help of a DC motor. [8]
 
  
