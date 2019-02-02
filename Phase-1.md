@@ -28,11 +28,24 @@
 <tr>
 <td>4</td>
 <td>How much will the Robot cost?</td>
-<td></td>
+<td>The Robot should not exceed a budget of Rs. 5000</td>
 <td>Constraint</td>
 </tr>
 <td>5</td>
 <td>How long the Robot should work?</td>
 <td>It should work between a range of 2 to 3 hours before undumping the waste collected by it </td>
 <td>Constraint</td>
+</tr>
+<tr>
+<td>6</td>
+<td>How will the Robot move?</td>
+<td>The Robot will be controlled by the user and will move in any direction given by the user</td>
+<td>Function</td>
+</tr>
+<tr>
+<td>7</td>
+<td>What should be the dimensions of the Robot?</td>
+<td>The dimensions of the Robot should not exceed a length of  </td>
+</tr>
+
 </tr>
