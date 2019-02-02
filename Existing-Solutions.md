@@ -11,18 +11,18 @@
 ### 2. Robotic Vacuum Machine. (2016-17)
 ![](http://www.bluebird-electric.net/oceanography/Ocean_Plastic_International_Rescue/Ocean_Rescue_International_Pictures/seavax-tank-testing-pv-panels-tracking.jpg)
 
-                                               Fig. 5 [6] 
+                                               Fig. 5 
 
-   * It works on solar power with the controller and a fishing net to collect the waste floating on the surface of water.
+   * It works on solar power with the controller and a fishing net to collect the waste floating on the surface of water. [6] 
 
 ***
 
 ### 3. A Robot by Mumbai Students. (2017)
 ![](https://cdn.dnaindia.com/sites/default/files/styles/full/public/2017/03/23/558897-vesit.jpg)
 
-                                                Fig. 6 [7]
+                                                Fig. 6 
 
-   * The structure of the robot is made up of used PVC pipes. It has a conveyor belt made up of rubber. The machine is connected to a computer. With the help of the camera, the movement of the robot can be monitored. 
+   * The structure of the robot is made up of used PVC pipes. It has a conveyor belt made up of rubber. The machine is connected to a computer. With the help of the camera, the movement of the robot can be monitored. [7]
 
 ***
 
