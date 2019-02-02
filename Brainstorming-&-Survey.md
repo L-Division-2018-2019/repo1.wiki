@@ -8,5 +8,5 @@
 <tr>
 <td>1</td>
 <td>Based on the weight of the machine and the weight that can float on water</td>
-<td>The toy should not weigh more than 600 gms</td>
+<td>The robot should not weigh more than 600 gms</td>
 </tr>
