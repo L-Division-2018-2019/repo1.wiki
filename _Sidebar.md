@@ -2,13 +2,13 @@
 
 * [Introduction](https://github.com/L-Division-2018-2019/repo1/wiki/Introduction-To-Beach-Cleaning-Robot/) 
 * [Existing Solutions](https://github.com/L-Division-2018-2019/repo1/wiki/Existing-Solutions)
-* [Related Websites](https://github.com/L-Division-2018-2019/repo1/wiki/3%29-Related-Websites)
-* [Components](https://github.com/L-Division-2018-2019/repo1/wiki/4%29-Components)
-* [Information Collected By Various Sources]( https://github.com/L-Division-2018-2019/repo1/wiki/5%29-Information-collected-by-various-sources)
-* [Direct Solutions](https://github.com/L-Division-2018-2019/repo1/wiki/6%29-Direct-Solution)
-* [Cleaning Robots Similar To Our Project](https://github.com/L-Division-2018-2019/repo1/wiki/7%29-Cleaning-robots-similar-to-our-project)
-* [Cost Estimation](https://github.com/L-Division-2018-2019/repo1/wiki/8%29-Cost-Estimation-for-Existing-Solution)
-* [Citations](https://github.com/L-Division-2018-2019/repo1/wiki/9%29-Citations)
+* [Related Websites](https://github.com/L-Division-2018-2019/repo1/wiki/Related-Websites)
+* [Components](https://github.com/L-Division-2018-2019/repo1/wiki/Components)
+* [Information Collected By Various Sources]( https://github.com/L-Division-2018-2019/repo1/wiki/Information-collected-by-various-sources)
+* [Direct Solutions](https://github.com/L-Division-2018-2019/repo1/wiki/Direct-Solution)
+* [Cleaning Robots Similar To Our Project](https://github.com/L-Division-2018-2019/repo1/wiki/Cleaning-robots-similar-to-our-project)
+* [Cost Estimation](https://github.com/L-Division-2018-2019/repo1/wiki/Cost-Estimation-for-Existing-Solution)
+* [Citations](https://github.com/L-Division-2018-2019/repo1/wiki/Citations)
 
 **Problem Definition**
 
