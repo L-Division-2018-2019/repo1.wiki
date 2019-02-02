@@ -9,8 +9,8 @@
 </tr>
 <tr>
 <td>1</td>
-<td>The machine should be able to Fish out waste from surface of water</td>
-<td>The machine should float on the surface of water </td>
+<td>How can the machine Fish out waste from surface of water?</td>
+<td>With the help of a fishing net or a conveyor belt</td>
 <td>The machine should work for 3 hours without stopping</td>
 </tr>
 <tr>
