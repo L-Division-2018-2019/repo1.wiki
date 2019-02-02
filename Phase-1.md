@@ -9,13 +9,13 @@
 </tr>
 <tr>
 <td>1</td>
-<td>How can the machine Fish out waste from surface of water?</td>
+<td>How can the robot fish out waste from surface of water?</td>
 <td>With the help of a fishing net or a conveyor belt</td>
 <td>Objective</td>
 </tr>
 <tr>
 <td>2</td>
-<td>Where should the Collected waste be stored?</td>
+<td>Where should the collected waste be stored?</td>
 <td>The collected waste should be stored in a container </td>
 <td>Objective</td>
 </tr>
