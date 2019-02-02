@@ -14,5 +14,5 @@
   
 * Storage tank:The storage capacity of the purifier differs which is the reason why we need to check the usage before making the final decision.
 
-* Drain line: The drain line is used to drain out the waste water which consists of dirt and other contaminants.[2]
+* Drain line: The drain line is used to drain out the waste water which consists of dirt and other contaminants.[10]
 
