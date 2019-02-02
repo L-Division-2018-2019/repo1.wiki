@@ -1,5 +1,5 @@
 ## Problem Definition
-                                 Table 1
+                                   Table 1
 <table style="Width=100%">
 <tr>
 <th>Sl no.</th>
