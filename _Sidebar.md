@@ -1,6 +1,6 @@
 **Pertinent Information**
 
-* [Introduction](https://github.com/L-Division-2018-2019/repo1/wiki/1%29-Introduction-To-Beach-Cleaning-Robot/) 
+* [Introduction](https://github.com/L-Division-2018-2019/repo1/wiki/Introduction-To-Beach-Cleaning-Robot/) 
 * [Existing Solutions](https://github.com/L-Division-2018-2019/repo1/wiki/2%29-Existing-Solutions)
 * [Related Websites](https://github.com/L-Division-2018-2019/repo1/wiki/3%29-Related-Websites)
 * [Components](https://github.com/L-Division-2018-2019/repo1/wiki/4%29-Components)
