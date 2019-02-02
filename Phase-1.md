@@ -21,9 +21,9 @@
 </tr>
 <tr>
 <td>3</td>
-<td></td>
-<td>It should have a wireless controller</td>
-<td>Cost Efficient & Easy to use</td>
+<td>How can the Robot be Controlled?</td>
+<td>It should be controlled using a wireless controller</td>
+<td>Objective</td>
 </tr>
 <tr>
 <td>4</td>
