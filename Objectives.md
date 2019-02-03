@@ -15,4 +15,4 @@ It must collect around 5 kg of waste at a time.
 Another Important thing is easy removal of the wastes which are collected in the waste collector/container.
 
 ***
-## Problem Definition 1.1
+## Problem Definition Version 1.1
