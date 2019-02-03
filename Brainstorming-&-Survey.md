@@ -24,3 +24,7 @@
 <td>Based on the cost of competing products in the market.</td>
 <td>The Robot should not exceed a budget of Rs. 5000</td>
 </tr>
+<td>5</td>
+<td>Based on the harmful effects caused by the wastes and polluting the water.</td>
+<td>The Robot should be able to completely remove the wastes on the surface of water.</td>
+</tr>
