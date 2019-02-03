@@ -1,0 +1,30 @@
+### Priority Among Various Objectives
+<table style="width=100%">
+<tr>
+<th>Goals</th>
+<th>Safety</th>
+<th>Stability</th>
+<th>Versatile</th>
+<th>Score</th>
+</tr>
+<tr>
+<th>Safety</th>
+<th>****</th>
+<th>0</th>
+<th>0</th>
+<th>0</th>
+</tr>
+<tr>
+<th>Stability</th>
+<th>0</th>
+<th>****</th>
+<th>1</th>
+<th>1<th>
+</tr>
+<tr>
+<th>Versatile</th>
+<th>1</th>
+<th>1</th>
+<th>****</th>
+<th>2</th>
+</tr>
