@@ -16,4 +16,4 @@ Another Important thing is easy removal of the wastes which are collected in the
 
 ***
 ## Problem Definition Version 1.1
-Design a beach cleaning robot which is able to collect different types and large amounts of wastes. It should be stable,safe and environment friendly. It also should have less human interference and easy disposal of waste is mandatory. 
+Design a beach cleaning robot which is able to collect different types and large amounts of wastes. It should be stable, safe and environment friendly. It also should have less human interference and easy disposal of waste is mandatory. 
