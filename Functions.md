@@ -11,6 +11,9 @@
 * **Collection**: The collecting box should not have any leakages.
 
 * **Waste unloading mechanism**: When the capacity of collecting tank exceeds its predetermined collecting limit, a compact and portable unloading mechanism comes into action for removal of wastes which are being collected in the collecting box.
+
+### Problem Definition Version 1.3
+
  
               
            
