@@ -51,7 +51,7 @@
 <tr>
 <td>8</td>
 <td>How can the Robot Fish out waste fem the surface of water?</td>
-<td>With the help of a wishing net or a conveyor belt</td>
+<td>With the help of a fishing net or a conveyor belt</td>
 <td>Function</td>
 </tr>
 <tr>
