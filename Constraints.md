@@ -6,7 +6,6 @@
 * User Friendly (Easy to use).
 * Environment Friendly.
 * Durable.
-* The Robot Should not be restricted to only one direction. It should be able to move in any direction as instructed by the user.
 
 ***
 ## Problem Definition Version 1.2
