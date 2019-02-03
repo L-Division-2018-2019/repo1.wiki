@@ -12,7 +12,7 @@ A DC motor is used that converts the energy supplied to it by the battery into a
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLHKWqZC_2IBtGl-quxLFcFzW7yT1bDL-0cDB5j3k0UG0GHyHW)
 
-                    Fig 8. DC Motor [6]
+                    Fig 8. DC Motor [8]
 ### 4. Electronic Speed Controller (ESC):
 An ESC is used to control the speed of the motor and is also used to stop the moving boat.
 
