@@ -1,4 +1,5 @@
 ### Priority Among Various Objectives
+              Table 3. Pair wise comparison chart
 <table style="width=100%">
 <tr>
 <th>Goals</th>
@@ -28,3 +29,10 @@
 <th>1</th>
 <th>1</th>
 </tr>
+</table>
+
+
+
+
+***
+
