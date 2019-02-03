@@ -13,7 +13,7 @@
 * **Waste unloading mechanism**: When the capacity of collecting tank exceeds its predetermined collecting limit, a compact and portable unloading mechanism comes into action for removal of wastes which are being collected in the collecting box.
 
 ### Problem Definition Version 1.3
-
+Design a robot that can move in any direction as instructed by the user and can detect wastes and hence collecting the waste and storing them in a leakage free box.
  
               
            
