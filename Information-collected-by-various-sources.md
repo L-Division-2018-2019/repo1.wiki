@@ -31,7 +31,7 @@
 <td>Propeller<\td>
 <td>The propeller is made up of light material such as polyform that has a revolving shaft that is connected to the motor. As the motor is powered the propeller starts moving which pushes the machine in forward direction <\td>
 <td>
-<a href="https://www.skyfilabs.com/project-ideas/water-cleaning-boat">https://www.skyfilabs.com/project-ideas/water-cleaning-boat</a>
+[Propeller](<a href="https://www.skyfilabs.com/project-ideas/water-cleaning-boat">https://www.skyfilabs.com/project-ideas/water-cleaning-boat</a>)
 <\td>
 <\tr>
 <tr>
