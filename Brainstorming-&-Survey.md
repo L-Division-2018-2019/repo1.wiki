@@ -19,6 +19,7 @@
 <td>Based on the quantity of waste </td>
 <td>The Robot should be able to gather around 5 kg of waste in a day</td>
 </tr>
+<tr>
 <td>4</td>
 <td>Based on the cost of competing products in the market.</td>
 <td>The robot should not exceed a budget of Rs. 5000</td>
