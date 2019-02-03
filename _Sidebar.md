@@ -16,3 +16,4 @@
 * [Brainstorming & Survey](https://github.com/L-Division-2018-2019/repo1/wiki/Brainstorming-&-Survey)
 * [Objectives](https://github.com/L-Division-2018-2019/repo1/wiki/Objectives)
 * [Constraints](https://github.com/L-Division-2018-2019/repo1/wiki/Constraints)
+* [Functions](https://github.com/L-Division-2018-2019/repo1/wiki/Functions)
