@@ -9,8 +9,8 @@
 </tr>
 <tr>
 <td>1</td>
-<td>How can the robot fish out waste from surface of water?</td>
-<td>With the help of a fishing net or a conveyor belt</td>
+<td>What kind of waste has to be collected?</td>
+<td>The Robot should not be restricted to collect only one kind of waste. It must diversify to accomplish the given task  </td>
 <td>Objective</td>
 </tr>
 <tr>
@@ -21,8 +21,8 @@
 </tr>
 <tr>
 <td>3</td>
-<td>How can the Robot be Controlled?</td>
-<td>It should be controlled using a wireless controller</td>
+<td>How environment friendly the Robot can be?</td>
+<td>The Robot should not harm the Aquatic Animals nor must have any kind of element that has adverse effect on the environment</td>
 <td>Objective</td>
 </tr>
 <tr>
@@ -50,14 +50,14 @@
 </tr>
 <tr>
 <td>8</td>
-<td></td>
-<td></td>
+<td>How can the Robot Fish out waste fem the surface of water?</td>
+<td>With the help of a wishing net or a conveyor belt</td>
 <td>Function</td>
 </tr>
 <tr>
 <td>9</td>
-<td></td>
-<td></td>
+<td>How can the Robot be Controlled?</td>
+<td>It should be controlled using a wireless controller</td>
 <td>Function</td>
 </tr>
 </tr>
