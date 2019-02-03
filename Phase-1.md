@@ -48,4 +48,16 @@
 <td>The Robot will be controlled by the user and will move in any direction given by the user</td>
 <td>Function</td>
 </tr>
+<tr>
+<td>8</td>
+<td></td>
+<td></td>
+<td>Function</td>
+</tr>
+<tr>
+<td>9</td>
+<td></td>
+<td></td>
+<td>Function</td>
+</tr>
 </tr>
