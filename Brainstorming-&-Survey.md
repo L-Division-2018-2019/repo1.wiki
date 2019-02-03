@@ -28,3 +28,8 @@
 <td>Based on the harmful effects caused by the wastes and polluting the water</td>
 <td>The Robot should be able to completely remove the wastes on the surface of water without any human involvement</td>
 </tr>
+<tr>
+<td>6</td>
+<td>Based on the different kinds of weather conditions</td>
+<td>The Robot should be durable</td>
+</tr>
