@@ -15,3 +15,7 @@
 <td>Based on the kind of wastes found while cleaning a water body</td>
 <td>The Robot should be tough enough to collect Plastic waste, plastic bottles, organic waste which include crop derbis, food waste and any type of waste which are floating on the surface of water</td>
 </tr>
+<td>3</td>
+<td>Based on the quantity of waste. </td>
+<td>The Robot should be able to gather around 5 kg of waste.</td>
+</tr>
