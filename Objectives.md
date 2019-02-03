@@ -8,7 +8,7 @@ The Robot must be user friendly.
 ### Environment Friendly
 The Robot should not harm the aquatic animals nor should cause adverse effect to the water body.
 ### Less Human Interference
-The very basic idea that should be satisfied that is to avoid the interference of the operator. This will happen only by the adoption and sustained usage of technology. 
+The very basic idea that should be satisfied is to avoid the interference of the operator. This will happen only by the adoption and sustained usage of technology. 
 ### Collect more amount of waste
 It must collect around 5 kg of waste at a time.
 ### Easy Disposal of waste
