@@ -10,3 +10,8 @@
 <td>Based on the weight of the machine and the weight that can float on water</td>
 <td>The robot should not weigh more than 600 gms</td>
 </tr>
+<tr>
+<td>2</td>
+<td>What kind of waste do you get while cleaning a water body?</td>
+<td>The Robot should be tough enough to collect Plastic waste, plastic bottles, organic waste which include crop derbis, food waste and any type of waste which are floating on the surface of water</td>
+</tr>
