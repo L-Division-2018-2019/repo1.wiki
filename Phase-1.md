@@ -10,7 +10,8 @@
 <tr>
 <td>1</td>
 <td>What kind of waste has to be collected?</td>
-<td>The Robot should not be restricted to collect only one kind of waste. It must diversify to accomplish the given task  </td>
+<td>The Robot should not be restricted to collect only one kind of waste. 
+</td>
 <td>Objective</td>
 </tr>
 <tr>
