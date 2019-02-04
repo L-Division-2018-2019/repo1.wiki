@@ -17,19 +17,19 @@
 <tr>
 <td>2</td>
 <td>Where should the collected waste be stored?</td>
-<td>The collected waste should be stored in a container </td>
+<td>The collected waste should be stored in a bin </td>
 <td>Objective</td>
 </tr>
 <tr>
 <td>3</td>
 <td>How environment friendly the Robot can be?</td>
-<td>The Robot should not harm the Aquatic Animals nor must have any kind of element that has adverse effect on the environment</td>
+<td>The Robot should not harm the Aquatic Animals nor should give any kind of by-products that can harm the environment</td>
 <td>Objective</td>
 </tr>
 <tr>
 <td>4</td>
 <td>How much will the Robot cost?</td>
-<td>The Robot should not exceed a budget of Rs. 5000</td>
+<td>The Robot should not exceed a budget of Rs. 4000</td>
 <td>Constraint</td>
 </tr>
 <td>5</td>
@@ -39,8 +39,8 @@
 </tr>
 <tr>
 <td>6</td>
-<td>What should be the dimensions of the Robot?</td>
-<td>The dimensions of the Robot should not exceed a length of half meter and a width of one fourth meter  </td>
+<td>Where should the Robot work?</td>
+<td>The Robot should only work on the surface of water</td>
 <td>Constraint</td>
 </tr>
 <tr>
@@ -51,8 +51,8 @@
 </tr>
 <tr>
 <td>8</td>
-<td>How can the Robot Fish out waste from the surface of water?</td>
-<td>With the help of a fishing net or a conveyor belt</td>
+<td>How should the Robot Fish out waste from the surface of water?</td>
+<td>The robot should be able to fish out the waste with the help of a fishing net or a conveyor belt</td>
 <td>Function</td>
 </tr>
 <tr>
