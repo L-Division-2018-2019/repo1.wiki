@@ -1,5 +1,5 @@
-### Priority Among Various Objectives
-              Table 3. Pair wise comparison chart
+## Priority Among Various Objectives
+###               Table 3. Pair-wise Comparison Chart
 <table style="width=100%">
 <tr>
 <th>Goals</th>
