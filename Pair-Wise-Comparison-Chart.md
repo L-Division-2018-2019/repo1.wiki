@@ -18,15 +18,15 @@
 <tr>
 <th>Versatile</th>
 <th>1</th>
-<th>****</th>
 <th>1</th>
+<th>****</th>
 <th>2</th>
 </tr>
 <tr>
 <th>Stability</th>
 <th>0</th>
-<th>1</th>
 <th>****</th>
+<th>1</th>
 <th>1</th>
 </tr>
 </table>
