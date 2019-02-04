@@ -2,9 +2,7 @@
 
 * **Direction**: The robot should not be restricted to only one particular direction. It should be able to move in all the directions instructed by the user. 
 
-* **Detection**: The process of detection of wastes must be done by using the following ways:
-1. A proper motion sensor.
-1. A camera of suitable pixels.
+* **Detection**: The process of detection of wastes must be automated.
 
 * **Waste picking mechanism**: It should be able to drag the wastes in the collecting tank which are being detected.
 
