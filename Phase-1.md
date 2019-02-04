@@ -57,7 +57,7 @@
 </tr>
 <tr>
 <td>9</td>
-<td>How can the Robot be Controlled?</td>
+<td>How should the Robot be Controlled?</td>
 <td>It should be controlled using a wireless controller</td>
 <td>Function</td>
 </tr>
