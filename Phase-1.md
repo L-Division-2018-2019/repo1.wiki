@@ -166,5 +166,18 @@ Another Important thing is easy removal of the wastes which are collected in the
 Design a beach cleaning robot which is able to collect different types of wastes such as plastics,polythene,wrappers etc and collect large amounts of wastes of around 5 kg. It should be able to withstand the loads exerted by the water waves and load of the waste collected. It also should not harm the aquatic animals nor should give out any by-products harmful to the environment. The robot itself should collect the waste with less human interference and there should be easy disposal of waste.   
 
 ***
+## List Of Constraints
+* Amount of waste collected < 1 kg 
+* Mass of the Robot < 1 kg
+* Cost of the product < Rs 5000
+* Must Float on the surface of water along with the load of the waste collected.
+* User Friendly (Easy to use).
+* Environment Friendly.
+
+***
+## Problem Definition Version 1.2
+Design an environment friendly beach cleaning robot which collects large amount of wastes in a particular time and mass of the robot should not exceed 1 kg. Also, it must float on the surface of water and must be cost efficient. 
+
+***
 
 
