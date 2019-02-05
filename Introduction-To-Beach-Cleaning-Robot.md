@@ -179,6 +179,8 @@ The arm can collect the waste off the surface of the water and put it back in th
 
 * Several companies offer huge equipment to fish out garbage from River, Lakes and Harbors. A larger boat can also be used for Rivers and oceans. The waste from the surface of the water is being collected using fishing nets and huge containers. [9] 
 ***
+## Cleaning Mechanisms Similar To Our Project
+
 ###  1. Aquaguard 
 (In local market)
 * Purifiers that we use ensures that we get clean and safe drinking water. There are different types of filtration processes such as Reverse osmosis water filtration and ultra filtration(UF). 
