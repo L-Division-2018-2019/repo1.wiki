@@ -68,6 +68,7 @@
 
 
 
+
                                              Table 2. Survey 
 <table style="width=100%">
 <tr>
@@ -103,8 +104,10 @@
 <td>Based on the different kinds of weather conditions</td>
 <td>The Robot should be durable</td>
 </tr>
+</table>
 
 ***
+
 
 ## Priority Among Various Objectives
 ###               Table 3. Pair-wise Comparison Chart
