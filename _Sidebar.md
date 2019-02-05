@@ -12,9 +12,4 @@
 
 **Problem Definition**
 
-* [Phase 1](https://github.com/L-Division-2018-2019/repo1/wiki/Phase-1)
-* [Brainstorming & Survey](https://github.com/L-Division-2018-2019/repo1/wiki/Brainstorming-&-Survey)
-* [Pair Wise Comparison Chart](https://github.com/L-Division-2018-2019/repo1/wiki/Pair-Wise-Comparison-Chart)
-* [Objectives](https://github.com/L-Division-2018-2019/repo1/wiki/Objectives)
-* [Constraints](https://github.com/L-Division-2018-2019/repo1/wiki/Constraints)
-* [Functions](https://github.com/L-Division-2018-2019/repo1/wiki/Functions)
+* [Review 1](https://github.com/L-Division-2018-2019/repo1/wiki/Phase-1)
