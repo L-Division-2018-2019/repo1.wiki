@@ -148,7 +148,7 @@
 
 ***
 ## Problem Definition Version 1.1
-Design a beach cleaning robot which is able to collect different types of wastes such as plastics,polythene,wrappers etc and collect large amounts of wastes. It should be able to withstand the force exerted by the water waves and load of the waste collected. It also should not harm the aquatic animals nor should give out any by-products harmful to the environment. The robot itself should collect the waste with less human interference and there should be easy disposal of waste.   
+Design a beach cleaning robot which works on the surface of water and collects different kinds of wastes such as plastics,food waste , crop debris etc and stores in a bin. The robot should be shock proof and should not have any kind of human interference such as disturbing the robot while the robot is working. 
 
 ***
 ## List Of Constraints
@@ -160,7 +160,7 @@ Design a beach cleaning robot which is able to collect different types of wastes
 
 ***
 ## Problem Definition Version 1.2
-Design an environment friendly beach cleaning robot which collects large amount of wastes in a particular time and mass of the robot should not exceed 1 kg. Also, it must float on the surface of water and must be cost efficient. 
+Design a beach cleaning robot which works on the surface of water and collects different kinds of wastes such as plastics,food waste , crop debris etc and stores in a bin. The weight of the robot should not exceed a weight of 1.5 kg and should cost in the range of Rs 4000-5000. The robot should be shock proof and should not have any kind of human interference such as disturbing the robot while the robot is working. Also, the robot should not have any leakages and must work for 2-3 hours before undumping the waste collected by it.
 
 ***
 
@@ -180,9 +180,7 @@ Design an environment friendly beach cleaning robot which collects large amount 
 
 
 ### Problem Definition Version 1.3
-Design a robot that can move in any direction as instructed by the user and can detect wastes and hence collecting the waste and storing them in a leakage free box.
- 
-              
+Design a beach cleaning robot which works on the surface of water and collects different kinds of wastes such as plastics,food waste , crop debris etc and stores in a bin. The weight of the robot should not exceed a weight of 1.5 kg and should cost in the range of Rs 4000-5000. The robot should not be restricted to only one particular direction, instead it should move in all the directions. The robot should be shock proof and should not have any kind of human interference such as disturbing the robot while the robot is working. It should be able to detect the wastes and drag them into the collecting bin whereas undumping the collected waste from the bin should be manual, hence semi-automated. Also, the robot should not have any leakages and must work for 2-3 hours before undumping the waste collected by it.
            
 
 
