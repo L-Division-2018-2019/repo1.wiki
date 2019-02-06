@@ -10,7 +10,7 @@
 <tr>
 <td>1</td>
 <td>What kind of waste has to be collected?</td>
-<td>The Robot should be tough enough to collect Plastic waste, plastic bottles, organic waste which include crop debris, food waste and any type of waste which are floating on the surface of water
+<td>The Robot should be able to collect Plastic waste, plastic bottles, organic waste which include crop debris, food waste and any type of waste which are floating on the surface of water
 </td>
 <td>Objective</td>
 </tr>
