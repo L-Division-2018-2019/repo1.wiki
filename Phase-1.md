@@ -22,8 +22,8 @@
 </tr>
 <tr>
 <td>3</td>
-<td>How environment friendly the Robot can be?</td>
-<td>The Robot should not harm the Aquatic Animals nor should give any kind of by-products that can harm the environment</td>
+<td>Where should the Robot work?</td>
+<td>The Robot should work on the surface of water</td>
 <td>Objective</td>
 </tr>
 <tr>
@@ -39,8 +39,8 @@
 </tr>
 <tr>
 <td>6</td>
-<td>Where should the Robot work?</td>
-<td>The Robot should only work on the surface of water</td>
+<td>How Can the robot be environment friendly?</td>
+<td>The Robot should not harm the Aquatic Animals nor should give any kind of by-products that can harm the environment</td>
 <td>Constraint</td>
 </tr>
 <tr>
@@ -58,7 +58,7 @@
 <tr>
 <td>9</td>
 <td>Should the machine be automated or manual?</td>
-<td>Semi automated</td>
+<td>Collecting the waste from the surface of water and storing it in the bin should be automated whereas undumping the collected waste from the bin should be manual </td>
 <td>Function</td>
 </tr>
 </tr>
