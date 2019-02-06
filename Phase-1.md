@@ -177,7 +177,7 @@ Design an environment friendly beach cleaning robot which collects large amount 
 
 * **Detection**: It should **detect** the wastes automatically
 
-* **Waste picking mechanism**: It should be able to **detect** and **drag** the wastes in the collecting tank.
+* **Waste picking mechanism**: It should be able to **detect** and **drag** the wastes in the collecting bin.
 
 
 * **Waste loading mechanism**:The waste should be **loaded** into the bin.
