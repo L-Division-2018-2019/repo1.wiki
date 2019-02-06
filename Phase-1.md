@@ -1,3 +1,4 @@
+Need Statement : Beach cleaning Robot
 ## Problem Definition
                                                  Table 1   
 <table style="Width=100%">
@@ -28,8 +29,8 @@
 </tr>
 <tr>
 <td>4</td>
-<td>How much will the Robot cost?</td>
-<td>The Robot should not exceed a budget of Rs. 4000</td>
+<td>What is your budget?</td>
+<td>The Robot should be within the range of 4000-5000</td>
 <td>Constraint</td>
 </tr>
 <td>5</td>
@@ -57,8 +58,8 @@
 </tr>
 <tr>
 <td>9</td>
-<td>How should the Robot be Controlled?</td>
-<td>It should be controlled using a wireless controller</td>
+<td>Should the machine be automated or manual?</td>
+<td>Semi automated</td>
 <td>Function</td>
 </tr>
 </tr>
@@ -79,31 +80,23 @@
 <tr>
 <td>1</td>
 <td>Based on the weight of the machine and the weight that can float on water</td>
-<td>The Robot should not weigh more than 600 gms</td>
+<td>The Robot should not exceed a weight of 1.5 kg</td>
 </tr>
 <tr>
 <td>2</td>
 <td>Based on the kind of wastes found while cleaning a water body</td>
 <td>The Robot should be tough enough to collect Plastic waste, plastic bottles, organic waste which include crop debris, food waste and any type of waste which are floating on the surface of water</td>
 </tr>
-<td>3</td>
-<td>Based on the quantity of waste </td>
-<td>The Robot should be able to gather around 5 kg of waste in a day</td>
-</tr>
 <tr>
-<td>4</td>
+<td>3</td>
 <td>Based on the cost of competing products in the market</td>
-<td>The Robot should not exceed a budget of Rs. 5000</td>
+<td>The Robot should be within the range of 4000-5000</td>
 </tr>
-<td>5</td>
+<td>4</td>
 <td>Based on the harmful effects caused by the wastes and polluting the water</td>
 <td>The Robot should be able to completely remove the wastes on the surface of water without any human involvement</td>
 </tr>
 <tr>
-<td>6</td>
-<td>Based on the different kinds of weather conditions</td>
-<td>The Robot should be durable</td>
-</tr>
 </table>
 
 ***
@@ -152,14 +145,12 @@
 The Robot must not be restricted to collect only one kind of waste. It must be tough enough to collect plastic waste, plastic bottles, organic waste and other waste materials that are floating on the surface of water.
 ### It should float:
 It should withstand extreme conditions such as additional load exerted by the water waves and load of the waste collected.
-### Environment Friendly
+### It should not harm the environment
 The Robot should not harm the aquatic animals nor should give out by products that can harm the environment.
 ### Less Human Interference
 It should be automated (the robot itself should collect the waste).
-### Collect more amount of waste
-It must collect around 5 kg of waste at a time.
 ### Easy Disposal of waste
-Another Important thing is easy removal of the wastes which are collected in the waste collector/container.
+Another Important thing is easy removal of the wastes which are collected in the bin.
 
 ***
 ## Problem Definition Version 1.1
@@ -167,12 +158,11 @@ Design a beach cleaning robot which is able to collect different types of wastes
 
 ***
 ## List Of Constraints
-* Amount of waste collected < 1 kg 
-* Mass of the Robot < 1 kg
+* The robot should not exceed a weight of 1.5 kg
 * Cost of the product < Rs 5000
 * Must Float on the surface of water along with the load of the waste collected.
-* User Friendly (Easy to use).
-* Environment Friendly.
+* The collecting bin should not have any leakages.
+* The robot should work between a range of 2 to 3 hours before undumping the waste collected by it.
 
 ***
 ## Problem Definition Version 1.2
@@ -183,15 +173,14 @@ Design an environment friendly beach cleaning robot which collects large amount 
 
 ## List of functions
 
-* **Direction**: The robot should not be restricted to only one particular direction. It should be able to move in all the directions instructed by the user. 
+* **Direction**: The robot should not be restricted to only one particular direction. It should be able to **move** in all the directions instructed by the user. 
 
-* **Detection**: The process of detection of wastes must be automated.
+* **Detection**: It should **detect** the wastes automatically
 
-* **Waste picking mechanism**: It should be able to drag the wastes in the collecting tank which are being detected.
+* **Waste picking mechanism**: It should be able to **detect** and **drag** the wastes in the collecting tank.
 
-* **Collection**: The collecting box should not have any leakages.
 
-* **Waste loading mechanism**:The waste should be loaded into the bin.
+* **Waste loading mechanism**:The waste should be **loaded** into the bin.
 
 ***
 
