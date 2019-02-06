@@ -140,16 +140,11 @@
 ***
 
 ## List of Objectives <img src="https://www.clipartmax.com/png/middle/15-156264_check-box-clip-art-checkmark-clipart.png" width="20">
-### Collect many types of waste :  
-The Robot must not be restricted to collect only one kind of waste. It must be tough enough to collect plastic waste, plastic bottles, organic waste and other waste materials that are floating on the surface of water.
-### It should float:
-It should withstand extreme conditions such as additional load exerted by the water waves and load of the waste collected.
-### It should not harm the environment
-The Robot should not harm the aquatic animals nor should give out by products that can harm the environment.
-### Less Human Interference
-It should be automated (the robot itself should collect the waste).
-### Easy Disposal of waste
-Another Important thing is easy removal of the wastes which are collected in the bin.
+* The robot should be able to collect different kinds of wastes like plastic wastes, plastic bottles,organic wastes,wrappers,crop debris and other waste materials that are floating on the surface of water.
+* The robot must float on the surface of water.
+* The robot should be designed to work on water.
+* There should not be any human interference while the robot is working.
+* It should be shock proof..
 
 ***
 ## Problem Definition Version 1.1
