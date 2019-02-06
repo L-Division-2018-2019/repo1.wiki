@@ -29,7 +29,7 @@
 <tr>
 <td>4</td>
 <td>What is your budget?</td>
-<td>The Robot should be within the range of 4000-5000</td>
+<td>The Robot should be within the range of Rs. 4000-5000</td>
 <td>Constraint</td>
 </tr>
 <td>5</td>
@@ -84,12 +84,12 @@
 <tr>
 <td>2</td>
 <td>Based on the kind of wastes found while cleaning a water body</td>
-<td>The Robot should be tough enough to collect Plastic waste, plastic bottles, organic waste which include crop debris, food waste and any type of waste which are floating on the surface of water</td>
+<td>The Robot should be able to collect Plastic waste, plastic bottles, organic waste which include crop debris, food waste and any type of waste which are floating on the surface of water</td>
 </tr>
 <tr>
 <td>3</td>
 <td>Based on the cost of competing products in the market</td>
-<td>The Robot should be within the range of 4000-5000</td>
+<td>The Robot should be within the range of Rs. 4000-5000</td>
 </tr>
 <td>4</td>
 <td>Based on the harmful effects caused by the wastes and polluting the water</td>
