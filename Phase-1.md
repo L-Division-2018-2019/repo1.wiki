@@ -144,7 +144,7 @@
 * The robot must float on the surface of water.
 * The robot should be designed to work on water.
 * There should not be any human interference while the robot is working.
-* It should be shock proof..
+* It should be shock proof.
 
 ***
 ## Problem Definition Version 1.1
