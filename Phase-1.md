@@ -148,7 +148,7 @@
 
 ***
 ## Problem Definition Version 1.1
-Design a beach cleaning robot which is able to collect different types of wastes such as plastics,polythene,wrappers etc and collect large amounts of wastes of around 5 kg. It should be able to withstand the loads exerted by the water waves and load of the waste collected. It also should not harm the aquatic animals nor should give out any by-products harmful to the environment. The robot itself should collect the waste with less human interference and there should be easy disposal of waste.   
+Design a beach cleaning robot which is able to collect different types of wastes such as plastics,polythene,wrappers etc and collect large amounts of wastes. It should be able to withstand the force exerted by the water waves and load of the waste collected. It also should not harm the aquatic animals nor should give out any by-products harmful to the environment. The robot itself should collect the waste with less human interference and there should be easy disposal of waste.   
 
 ***
 ## List Of Constraints
