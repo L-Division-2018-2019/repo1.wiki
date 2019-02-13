@@ -74,7 +74,7 @@
 <tr><td>1<td><td>The Robot should drag and load the waste into the waste storage bin</tr>
 <tr><td><th>Indication<td></tr>
 <tr><td>1<td><td>Indicate the user by giving a beep sound when the waste storage bin is full </tr>
-<tr><td>2<td>Unload the waste collected from the bin<td></tr>
+<tr><td>2<td>Unload the collected waste from the bin<td></tr>
 </table>
 
 
