@@ -83,6 +83,11 @@
 ![](https://user-images.githubusercontent.com/46897458/52726285-e997ec80-2fd8-11e9-9db6-b70b0fb2600d.PNG)
 
 
+## Glass box representation
+
+![](https://user-images.githubusercontent.com/46897458/52730092-94f86f80-2fe0-11e9-89a3-69e71f6af742.png)
+
+
 
 ### Morphological Chart
 <table style="Width:100%">
