@@ -74,18 +74,21 @@
 <tr><td>1<td><td>The Robot should drag and load the waste into the waste storage bin</tr>
 <tr><td><th>Indication<td></tr>
 <tr><td>1<td><td>Indicate the user by giving a beep sound when the waste storage bin is full </tr>
-<tr><td>2<td>Unload the collected waste from the bin<td></tr>
+<tr><td>2<td>Unload the collected waste from the bin<td></td></tr>
 </table>
-
 
 ##  Functional Tree
 
 ![](https://user-images.githubusercontent.com/46897458/52726285-e997ec80-2fd8-11e9-9db6-b70b0fb2600d.PNG)
+***
+
 
 
 ## Glass box representation
 
 ![](https://user-images.githubusercontent.com/46897458/52730092-94f86f80-2fe0-11e9-89a3-69e71f6af742.png)
+***
+
 
 
 
@@ -128,6 +131,9 @@
 </tr>
 </table>
 
+***
+
+
 ## Concepts
 Design 1:
 * DC motor
@@ -137,6 +143,8 @@ Design 1:
 
 ![img-20190213-wa0033](https://user-images.githubusercontent.com/46968935/52728069-9f186f00-2fdc-11e9-82dc-34f70cb1c65a.jpg)
 
+***
+
 Design 2:
 * DC motor
 * Pulleys to move the plates
@@ -144,12 +152,16 @@ Design 2:
 * Collecting waste with the help of Plates
 
 ![img-20190213-wa0032](https://user-images.githubusercontent.com/46968935/52727817-08e44900-2fdc-11e9-97c0-0329bff231b5.jpg)
+***
+
 
 Design 3:
 * Air Propellers
 * DC motor
 * Linkage Mechanism to collect the waste and store it into the waste mesh
 ![img-20190213-wa0043](https://user-images.githubusercontent.com/46968935/52731483-d2123100-2fe3-11e9-92c6-2789bb1b0362.jpg)
+***
+
 
 
 Design 4:
@@ -157,6 +169,8 @@ Design 4:
 * DC motor
 * Fishing net used as waste storage bin
 ![img-20190213-wa0045](https://user-images.githubusercontent.com/46968935/52731485-d2aac780-2fe3-11e9-854e-d24059167e9a.jpg)
+***
+
 
 
 
