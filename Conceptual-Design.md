@@ -32,15 +32,15 @@
 <td></td>
 </tr>
 <tr>
-<th></th>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
+<th>Storing Waste</th>
+<td>Rectangular Bin</td>
+<td>Mesh</td>
+<td>Fishing Net</td>
+<td>Plastic Tray</td>
 </tr>
 <tr>
-<th></th>
-<td></td>
+<th>Detection</th>
+<td>IR Sensor</td>
 <td></td>
 <td></td>
 <td></td>
