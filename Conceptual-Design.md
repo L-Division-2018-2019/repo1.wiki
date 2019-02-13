@@ -1,4 +1,5 @@
 ### Black Box Representation
+![img-20190213-wa0009](https://user-images.githubusercontent.com/46968935/52714334-9d8c7e00-2fbf-11e9-91a2-898270c65a64.jpg)
 
 **Input**
 
