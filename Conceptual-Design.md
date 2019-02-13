@@ -16,6 +16,8 @@
 **Data**: The output data may be in the form of a beep which indicates that the storage bin is full.
 
 **Material**: Materialistic output is in the form of waste collected. 
+***
+
 
 ## **List of main functions:**
  
@@ -26,6 +28,8 @@
 **Waste picking mechanism:** It should be able to detect and drag the wastes in the collecting bin.
 
 **Waste loading mechanism**:The waste should be loaded into the bin.
+***
+
 
 ## User Interaction-System Behavior table
 
@@ -42,17 +46,43 @@
 </tr>
 <tr>
 <td>1</td>
-<td>Instruct the robot</td>
+<td>Instruct the Robot</td>
 <td>Accept the instructions given by the user </td>
 <tr>
 <td>2<td>
 <td>Move in that particular direction</td>
 </tr>
+<tr>
+<td>
+<th>Detection</th>
+<td>
+</tr>
+<tr>
+<td>1</td>
+<td></td>
+<td>Detect all kind of wastes (such as plastic bags and bottles) </td>
+</tr>
+<tr>
+<td>
+<th>Waste Picking Mechanism</th>
+<td>
+</tr><tr>
+<td>1</td>
+<td><td>Detect the waste and drag it into the collecting bin
+</tr>
+<tr><td><th>Waste Loading Mechanism</th><td></tr>
+<tr><td>1<td><td>The Robot should drag and load the waste into the waste storage bin</tr>
+<tr><td><th>Indication<td></tr>
+<tr><td>1<td><td>Indicate the user by giving a beep sound when the waste storage bin is full </tr>
+<tr><td>2<td>Unload the waste collected from the bin<td></tr>
 </table>
+
 
 ##  Functional Tree
 
 ![](https://user-images.githubusercontent.com/46897458/52719401-979c9a00-2fcb-11e9-8bc8-a3928df50f9f.PNG)
+***
+
 
 
 ### Morphological Chart
@@ -93,3 +123,4 @@
 <td></td>
 </tr>
 </table>
+
