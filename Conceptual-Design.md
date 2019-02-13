@@ -5,19 +5,19 @@
 
 **Energy**: Energy is in the form of electrical energy which is being supplied to the motors.
  
-**Data**: 
+**Data**: The input data can be in the form of Signals to move the boat in a particular direction.
 
 **Material**:
  
-**Output**
+## **Output**
 
-1)**Energy**: 
+**Energy**: The output energy is in the form of kinetic energy which helps the boat to move forward. Energy may also be used to do some mechanical work. 
 
-2)**Data**:
+**Data**: The output data may be in the form of a beep which indicates that the storage bin is full.
 
-3)**Material**:
+**Material**: Materialistic output is in the form of waste collected. 
 
-### **List of main functions:**
+## **List of main functions:**
  
 **Direction**: The robot should not be restricted to only one particular direction. It should be able to move in all the directions instructed by the user.
 
