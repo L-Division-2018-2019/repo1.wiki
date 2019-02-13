@@ -1,11 +1,30 @@
 ### Black Box Representation
 
+**Input**
 
+1)**Energy**: Energy is in the form of electrical energy which is being supplied to the motors.
+ 
+2)**Data**: 
 
+3)**Material**:
+ 
+**Output**
 
+1)**Energy**: 
 
+2)**Data**:
 
+3)**Material**:
 
+### **List of main functions:**
+ 
+**Direction**: The robot should not be restricted to only one particular direction. It should be able to move in all the directions instructed by the user.
+
+**Detection**: It should detect the wastes automatically
+
+**Waste picking mechanism:** It should be able to detect and drag the wastes in the collecting bin.
+
+**Waste loading mechanism**:The waste should be loaded into the bin.
 
 
 ### Morphological Chart
