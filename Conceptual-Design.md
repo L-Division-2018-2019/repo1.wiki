@@ -7,7 +7,7 @@
  
 **Data**: The input data can be in the form of Signals to move the boat in a particular direction.
 
-**Material**:
+**Material**: Waste that has to be collected is a form of materialistic input
  
 ## **Output**
 
