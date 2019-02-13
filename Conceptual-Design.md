@@ -27,6 +27,29 @@
 
 **Waste loading mechanism**:The waste should be loaded into the bin.
 
+## User Interaction-System Behavior table
+
+<table style="Width:100%">
+<tr>
+<th></th>
+<th>Direction</th>
+<th></th>
+</tr>
+<tr>
+<th>Steps</th>
+<th>User Functions</th>
+<th>System Behavior</th>
+</tr>
+<tr>
+<td>1</td>
+<td>Instruct the robot</td>
+<td>Accept the instructions given by the user </td>
+<tr>
+<td>2<td>
+<td>Move in that particular direction</td>
+</tr>
+</table>
+
 ##  Functional Tree
 
 ![](https://user-images.githubusercontent.com/46897458/52719401-979c9a00-2fcb-11e9-8bc8-a3928df50f9f.PNG)
@@ -69,3 +92,4 @@
 <td></td>
 <td></td>
 </tr>
+</table>
