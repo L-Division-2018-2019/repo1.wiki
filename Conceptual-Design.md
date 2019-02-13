@@ -124,12 +124,15 @@
 </table>
 
 ## Concepts
-1)
+Design 1:
 * DC motor
 * Pulleys to move the plates
 * Single Propeller
 * Collecting waste with the help of Plates
 
 ![img-20190213-wa0032](https://user-images.githubusercontent.com/46968935/52727817-08e44900-2fdc-11e9-97c0-0329bff231b5.jpg)
+
+Design 2:
+
 
 
