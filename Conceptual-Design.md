@@ -126,13 +126,21 @@
 ## Concepts
 Design 1:
 * DC motor
+* Dual Propellers
+* Conveyor belt to drag in waste
+* IR sensor
+
+![img-20190213-wa0033](https://user-images.githubusercontent.com/46968935/52728069-9f186f00-2fdc-11e9-82dc-34f70cb1c65a.jpg)
+
+Design 2:
+* DC motor
 * Pulleys to move the plates
 * Single Propeller
 * Collecting waste with the help of Plates
 
 ![img-20190213-wa0032](https://user-images.githubusercontent.com/46968935/52727817-08e44900-2fdc-11e9-97c0-0329bff231b5.jpg)
 
-Design 2:
+Design 3:
 
 
 
