@@ -146,6 +146,17 @@ Design 2:
 ![img-20190213-wa0032](https://user-images.githubusercontent.com/46968935/52727817-08e44900-2fdc-11e9-97c0-0329bff231b5.jpg)
 
 Design 3:
+* Air Propellers
+* DC motor
+* Linkage Mechanism to collect the waste and store it into the waste mesh
+![img-20190213-wa0043](https://user-images.githubusercontent.com/46968935/52731483-d2123100-2fe3-11e9-92c6-2789bb1b0362.jpg)
+
+
+Design 4:
+* Single Propeller
+* DC motor
+* Fishing net used as waste storage bin
+![img-20190213-wa0045](https://user-images.githubusercontent.com/46968935/52731485-d2aac780-2fe3-11e9-854e-d24059167e9a.jpg)
 
 
 
