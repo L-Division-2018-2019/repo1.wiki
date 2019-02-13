@@ -27,6 +27,10 @@
 
 **Waste loading mechanism**:The waste should be loaded into the bin.
 
+##  Functional Tree
+
+![](https://user-images.githubusercontent.com/46897458/52719401-979c9a00-2fcb-11e9-8bc8-a3928df50f9f.PNG)
+
 
 ### Morphological Chart
 <table style="Width:100%">
