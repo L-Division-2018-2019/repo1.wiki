@@ -118,9 +118,9 @@
 <tr>
 <th>Storing Waste</th>
 <td>Rectangular Bin</td>
-<td>Mesh</td>
-<td>Fishing Net</td>
-<td>Plastic Tray</td>
+<td>Bag or Box</td>
+<td>Aluminum mesh</td>
+<td>Fishing net</td>
 </tr>
 <tr>
 <th>Detection</th>
