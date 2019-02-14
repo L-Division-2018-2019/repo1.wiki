@@ -35,16 +35,16 @@
 
 <table style="Width:100%">
 <tr>
-<th></th>
-<th>Direction</th>
-<th></th>
-</tr>
-<tr>
 <th>Steps</th>
 <th>User Functions</th>
 <th>System Behavior</th>
 </tr>
 <tr>
+<tr>
+<th></th>
+<th>Direction</th>
+<th></th>
+</tr>
 <td>1</td>
 <td>Instruct the Robot</td>
 <td>Accept the instructions given by the user </td>
