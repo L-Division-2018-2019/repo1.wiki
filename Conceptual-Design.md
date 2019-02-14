@@ -135,7 +135,7 @@
 
 
 ## Concepts
-Design 1:
+### Design 1:
 * DC motor
 * Dual Propellers
 * Conveyor belt to drag in waste
@@ -145,7 +145,7 @@ Design 1:
 
 ***
 
-Design 2:
+### Design 2:
 * DC motor
 * Pulleys to move the plates
 * Single Propeller
@@ -155,7 +155,7 @@ Design 2:
 ***
 
 
-Design 3:
+### Design 3:
 * Air Propellers
 * DC motor
 * Linkage Mechanism to collect the waste and store it into the waste mesh
@@ -164,7 +164,7 @@ Design 3:
 
 
 
-Design 4:
+### Design 4:
 * Single Propeller
 * DC motor
 * Fishing net used as waste storage bin
