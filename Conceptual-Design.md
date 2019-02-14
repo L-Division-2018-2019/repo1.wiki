@@ -113,7 +113,7 @@
 <td>Conveyor Belt</td>
 <td>Fishing Net</td>
 <td>Linkage Mechanism</td>
-<td></td>
+<td>Collecting plates</td>
 </tr>
 <tr>
 <th>Storing Waste</th>
