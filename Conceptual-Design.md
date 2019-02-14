@@ -104,16 +104,16 @@
 <tr>
 <th>Moving </th>
 <td>Propellers</td>
-<td>Air Propellers</td>
 <td>Pulley</td>
+<td>Air Propellers</td>
 <td>Automatic Rowing</td>
 </tr>
 <tr>
 <th>Collecting The waste</th>
 <td>Conveyor Belt</td>
-<td>Linkage Mechanism</td>
-<td>Fishing Net</td>
 <td>Collecting plates</td>
+<td>Linkage Mechanism</td>
+<td>Fishing net</td>
 </tr>
 <tr>
 <th>Storing Waste</th>
