@@ -86,7 +86,7 @@
 
 ## Glass box representation
 
-![](https://user-images.githubusercontent.com/46897458/52730092-94f86f80-2fe0-11e9-89a3-69e71f6af742.png)
+![](https://user-images.githubusercontent.com/46897458/52759713-eb8e9980-3032-11e9-9901-ae2f38f0edfe.png)
 ***
 
 
