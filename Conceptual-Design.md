@@ -110,7 +110,7 @@
 </tr>
 <tr>
 <th>Collecting The waste</th>
-<td>Conveyor Belt <img src="https://www.google.com/search?q=conveyor+belt&source=lnms&tbm=isch&sa=X&ved=0ahUKEwi2x7D8n7rgAhXLV30KHSc1CHsQ_AUIDigB&biw=1366&bih=625#imgrc=IZ9iQfxc5tVYVM:"width="80"></td>
+<td>Conveyor Belt </td>
 <td>Collecting plates</td>
 <td>Linkage Mechanism</td>
 <td>Fishing net</td>
