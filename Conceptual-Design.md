@@ -67,7 +67,7 @@
 <th>Waste Picking Mechanism</th>
 <td>
 </tr><tr>
-<td>ii</td>
+<td>i</td>
 <td><td>Detect the waste and drag it into the collecting bin
 </tr>
 <tr><td><th>Waste Loading Mechanism</th><td></tr>
