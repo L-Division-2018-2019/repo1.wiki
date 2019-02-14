@@ -111,8 +111,8 @@
 <tr>
 <th>Collecting The waste</th>
 <td>Conveyor Belt</td>
-<td>Fishing Net</td>
 <td>Linkage Mechanism</td>
+<td>Fishing Net</td>
 <td>Collecting plates</td>
 </tr>
 <tr>
