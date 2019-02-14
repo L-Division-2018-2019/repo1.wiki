@@ -45,11 +45,11 @@
 <th>Direction</th>
 <th></th>
 </tr>
-<td>1</td>
+<td>i</td>
 <td>Instruct the Robot</td>
 <td>Accept the instructions given by the user </td>
 <tr>
-<td>2<td>
+<td>ii<td>
 <td>Move in that particular direction</td>
 </tr>
 <tr>
@@ -58,7 +58,7 @@
 <td>
 </tr>
 <tr>
-<td>1</td>
+<td>i</td>
 <td></td>
 <td>Detect all kind of wastes (such as plastic bags and bottles) </td>
 </tr>
@@ -67,14 +67,14 @@
 <th>Waste Picking Mechanism</th>
 <td>
 </tr><tr>
-<td>1</td>
+<td>ii</td>
 <td><td>Detect the waste and drag it into the collecting bin
 </tr>
 <tr><td><th>Waste Loading Mechanism</th><td></tr>
-<tr><td>1<td><td>The Robot should drag and load the waste into the waste storage bin</tr>
+<tr><td>i<td><td>The Robot should drag and load the waste into the waste storage bin</tr>
 <tr><td><th>Indication<td></tr>
-<tr><td>1<td><td>Indicate the user by giving a beep sound when the waste storage bin is full </tr>
-<tr><td>2<td>Unload the collected waste from the bin<td></td></tr>
+<tr><td>i<td><td>Indicate the user by giving a beep sound when the waste storage bin is full </tr>
+<tr><td>ii<td>Unload the collected waste from the bin<td></td></tr>
 </table>
 
 ##  Functional Tree
