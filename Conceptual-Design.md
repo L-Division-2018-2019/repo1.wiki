@@ -104,7 +104,7 @@
 <tr>
 <th>Moving </th>
 <td>Propellers</td>
-<td>Gears</td>
+<td>Air Propellers</td>
 <td>Pulley</td>
 <td>Automatic Rowing</td>
 </tr>
