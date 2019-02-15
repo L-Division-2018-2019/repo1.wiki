@@ -127,9 +127,9 @@ Design a beach cleaning robot which works on the surface of water and collects d
 <td>Fishing net</td>
 </tr>
 <tr>
-<th>Detection</th>
-<td>IR Sensor</td>
-<td></td>
+<th>Indication</th>
+<td>Beep sound</td>
+<td>Light</td>
 <td></td>
 <td></td>
 </tr>
