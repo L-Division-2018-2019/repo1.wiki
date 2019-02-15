@@ -2,7 +2,7 @@
 Design a beach cleaning robot which works on the surface of water and collects different kinds of wastes such as plastics, crop debris etc and stores in a bin. The weight of the robot should not exceed a weight of 2.5 kg and should cost in the range of Rs 4000-5000. The robot should not be restricted to only one particular direction, instead it should move in all the directions. It should be able to detect the wastes and drag them into the collecting bin whereas undumping the collected waste from the bin should be manual. The robot should not have any leakages(For Wastes collected) 
 
 ### Black Box Representation:
-![img-20190213-wa0009](https://user-images.githubusercontent.com/46968935/52714334-9d8c7e00-2fbf-11e9-91a2-898270c65a64.jpg)
+![](https://user-images.githubusercontent.com/46897458/52848117-f4b35f80-3133-11e9-88f7-274f87343f1e.png)
 
 ## **Input**
 
