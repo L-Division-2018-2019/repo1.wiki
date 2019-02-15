@@ -82,9 +82,7 @@ Design a beach cleaning robot which works on the surface of water and collects d
 
 ##  Functional Tree
 
-![](https://user-images.githubusercontent.com/46897458/52760703-89d02e80-3036-11e9-8f3b-3ee978b136b2.PNG)
-
-***
+![](https://user-images.githubusercontent.com/46897458/52866932-bd5da680-3165-11e9-8254-c80494951113.PNG)
 
 
 
