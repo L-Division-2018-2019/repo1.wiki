@@ -143,7 +143,7 @@ Design a beach cleaning robot which works on the surface of water and collects d
 * Conveyor belt to drag in waste
 * IR sensor
 
-![img-20190213-wa0033](https://user-images.githubusercontent.com/46968935/52728069-9f186f00-2fdc-11e9-82dc-34f70cb1c65a.jpg)
+![](https://user-images.githubusercontent.com/46897458/52895543-05221380-31e2-11e9-9418-128a75b87c4d.jpg)
 
 ***
 
