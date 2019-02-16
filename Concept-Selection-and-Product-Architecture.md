@@ -34,4 +34,9 @@
 ### Selected Design
 Design Number 
 
+### Clustering of sub-function and functions in to sub system in glass box/function tree
+
+
+### Identified list of Sub-Systems
+
 
