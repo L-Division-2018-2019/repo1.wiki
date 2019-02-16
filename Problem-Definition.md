@@ -143,8 +143,9 @@
 * The robot should be able to collect different kinds of wastes like plastic wastes, plastic bottles,organic wastes,wrappers,crop debris and other waste materials that are floating on the surface of water.
 * The robot must float on the surface of water.
 * The robot should be designed to work on water.
-* There should not be any human interference while the robot is working.
-* It should be shock proof.
+* It should have sufficient amount of storage capacity
+* The Robot should be portable
+* Easy to operate and maintain
 
 ***
 ## Problem Definition Version 1.1
