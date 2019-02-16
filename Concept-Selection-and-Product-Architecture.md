@@ -11,7 +11,7 @@
 </tr>
 <tr>
 <th>Floatability</th>
-<td>9</td>
+<td>10</td>
 </tr>
 <tr>
 <th>Portability</th>
@@ -23,7 +23,7 @@
 </tr>
 <tr>
 <th>Cost</th>
-<td>10</td>
+<td>9</td>
 </tr>
 </table>
 
