@@ -7,7 +7,7 @@
 </tr>
 <tr>
 <th>Storage capacity</th>
-<td>8</td>
+<td>7</td>
 </tr>
 <tr>
 <th>Floatability</th>
@@ -15,11 +15,11 @@
 </tr>
 <tr>
 <th>Portability</th>
-<td>8</td>
+<td>6</td>
 </tr>
 <tr>
 <th>Ease of use and maintenance</th>
-<td>9</td>
+<td>8</td>
 </tr>
 <tr>
 <th>Cost</th>
