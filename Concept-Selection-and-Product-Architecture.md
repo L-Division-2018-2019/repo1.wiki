@@ -6,23 +6,23 @@
 <th>Weightage</th>
 </tr>
 <tr>
-<td>Storage capacity</td>
+<th>Storage capacity</th>
 <td>8</td>
 </tr>
 <tr>
-<td>Floatability</td>
+<th>Floatability</th>
 <td>9</td>
 </tr>
 <tr>
-<td>Portability</td>
+<th>Portability</th>
 <td>8</td>
 </tr>
 <tr>
-<td>Ease of use and maintenance</td>
+<th>Ease of use and maintenance</th>
 <td>9</td>
 </tr>
 <tr>
-<td>Cost</td>
+<th>Cost</th>
 <td>10</td>
 </tr>
 </table>
