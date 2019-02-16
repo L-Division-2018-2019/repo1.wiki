@@ -1,4 +1,4 @@
-## Weights Assigned to Prioritized objectives
+### Weights Assigned to Prioritized objectives
 
 <table style="width=100%">
 <tr>
@@ -25,3 +25,13 @@
 <td>Cost</td>
 <td>10</td>
 </tr>
+</table>
+
+### PUGH Chart
+
+### Justification of PUGH Chart
+
+### Selected Design
+Design Number 
+
+
