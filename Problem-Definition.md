@@ -10,7 +10,7 @@
 <tr>
 <td>1</td>
 <td>What kind of waste has to be collected?</td>
-<td>The Robot should be able to collect Plastic waste, plastic bottles, organic waste which include crop debris, food waste and any type of waste which are floating on the surface of water
+<td>The Robot should be able to collect Plastic waste, plastic bottles, organic waste which include crop debris and any type of waste which are floating on the surface of water
 </td>
 <td>Objective</td>
 </tr>
@@ -33,8 +33,8 @@
 <td>Constraint</td>
 </tr>
 <td>5</td>
-<td>How long the Robot should work?</td>
-<td>It should work between a range of 2 to 3 hours before undumping the waste collected by it </td>
+<td>How long the battery of the Robot should work?</td>
+<td>The battery of the Robot should work at a stretch of 2 to 3 hours </td>
 <td>Constraint</td>
 </tr>
 <tr>
@@ -51,8 +51,8 @@
 </tr>
 <tr>
 <td>8</td>
-<td>How should the Robot Fish out waste from the surface of water?</td>
-<td>The robot should be able to fish out the waste with the help of a fishing net or a conveyor belt</td>
+<td>Is indication required when the bin is completely filled?</td>
+<td>Yes, the robot should notify the user</td>
 <td>Function</td>
 </tr>
 <tr>
@@ -79,12 +79,12 @@
 <tr>
 <td>1</td>
 <td>Based on the weight of the machine and the weight that can float on water</td>
-<td>The Robot should not exceed a weight of 1.5 kg</td>
+<td>The Robot should not exceed a weight of 2.5 kg</td>
 </tr>
 <tr>
 <td>2</td>
 <td>Based on the kind of wastes found while cleaning a water body</td>
-<td>The Robot should be able to collect Plastic waste, plastic bottles, organic waste which include crop debris, food waste and any type of waste which are floating on the surface of water</td>
+<td>The Robot should be able to collect Plastic waste, plastic bottles, organic waste which include crop debris and any type of waste which are floating on the surface of water</td>
 </tr>
 <tr>
 <td>3</td>
@@ -93,7 +93,7 @@
 </tr>
 <td>4</td>
 <td>Based on the harmful effects caused by the wastes and polluting the water</td>
-<td>The Robot should be able to completely remove the wastes on the surface of water without any human involvement</td>
+<td>The Robot should be able to completely remove the wastes from the surface of water without giving out any by-products</td>
 </tr>
 <tr>
 </table>
