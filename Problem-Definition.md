@@ -22,7 +22,7 @@
 </tr>
 <tr>
 <td>3</td>
-<td>Where should the Robot work?</td>
+<td>Where should the Robot work(land or water)?</td>
 <td>The Robot should work on the surface of water</td>
 <td>Objective</td>
 </tr>
