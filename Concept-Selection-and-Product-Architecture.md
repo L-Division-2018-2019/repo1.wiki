@@ -28,6 +28,7 @@
 </table>
 
 ### PUGH Chart
+![screenshot 2](https://user-images.githubusercontent.com/46897458/52896035-461d2680-31e8-11e9-9687-df5feb9f92bd.png)
 
 ### Justification of PUGH Chart
 
