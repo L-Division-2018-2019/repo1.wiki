@@ -43,7 +43,7 @@
 
 ***
 
-### Clustering of sub-function and functions in to sub system in glass box/function tree
+### Clustering of sub-function and functions into sub system in glass box/function tree
 ***
 
 
