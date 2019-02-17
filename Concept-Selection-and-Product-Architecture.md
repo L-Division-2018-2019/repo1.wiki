@@ -49,7 +49,29 @@
 
 
 ### Identified list of Sub-Systems
-***
+<table style="width=100%">
+<tr>
+<th>Sl. No</th>
+<th>Sub System name</th>
+</tr>
+<tr>
+<th>1</th>
+<td>Working unit</td>
+</tr>
+<tr>
+<th>2</th>
+<td>Transferring unit</td>
+</tr>
+<tr>
+<th>3</th>
+<td>Collecting unit</td>
+</tr>
+<tr>
+<th>4</th>
+<td>Indicating unit</td>
+</tr>
+</table>
+
 
 
 
