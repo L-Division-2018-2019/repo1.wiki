@@ -100,14 +100,18 @@
 ![s2](https://user-images.githubusercontent.com/46968935/52914594-5ae4e180-32f0-11e9-8371-89111e5cd0b5.PNG)
 
 **Explanation:**
+* The waste is being transferred to the bin by means of collecting plates.
 
 ![s3](https://user-images.githubusercontent.com/46968935/52914595-5d473b80-32f0-11e9-9496-59154c0b5e44.PNG)
 
 **Explanation:**
+* The waste is being collected to the bin when it gets transferred from the water body to the bin. 
+* When the bin is completely filled, a light is produced which notifies the user that the bin has to be emptied.
 
 ![s4](https://user-images.githubusercontent.com/46968935/52914597-60dac280-32f0-11e9-8da5-a1dc783b9cb7.PNG)
 
 **Explanation:**
+* 
 
 
 
