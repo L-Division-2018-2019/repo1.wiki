@@ -33,7 +33,7 @@
 ***
 
 ### Justification of PUGH Chart
-![capture](https://user-images.githubusercontent.com/46968935/52908182-77ecc680-3296-11e9-81c9-a3768c9eac33.PNG)
+![upload](https://user-images.githubusercontent.com/46968935/52910507-818a2480-32be-11e9-825e-b2e8e81173bd.PNG)
 
 ***
 
