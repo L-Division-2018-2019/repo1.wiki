@@ -39,7 +39,7 @@
 
 
 ### Selected Design:
-**Design Number 3** 
+**Design Idea 2** 
 
 ***
 
