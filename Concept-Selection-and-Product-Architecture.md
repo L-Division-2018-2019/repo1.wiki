@@ -1,4 +1,4 @@
-### Weights Assigned to Prioritized objectives
+### Weights Assigned to Prioritized Objectives
 
 <table style="width=100%">
 <tr>
