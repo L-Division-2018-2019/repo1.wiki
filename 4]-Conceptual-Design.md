@@ -95,43 +95,8 @@ Design a beach cleaning robot which works on the surface of water and collects d
 
 
 ### Morphological Chart
-<table style="Width:100%">
-<tr>
-<th>Function</th>
-<th>Mean 1</th>
-<th>Mean 2</th>
-<th>Mean 3</th>
-<th>Mean 4</th>
-</tr>
-<tr>
-<th>Moving </th>
-<td>Propellers</td>
-<td>Pulley</td>
-<td>Air Propellers</td>
-<td>Automatic Rowing</td>
-</tr>
-<tr>
-<th>Collecting The waste</th>
-<td>Conveyor Belt </td>
-<td>Collecting plates</td>
-<td>Linkage Mechanism</td>
-<td>Fishing net</td>
-</tr>
-<tr>
-<th>Storing Waste</th>
-<td>Rectangular Bin</td>
-<td>Bag or Box</td>
-<td>Aluminum mesh</td>
-<td>Fishing net</td>
-</tr>
-<tr>
-<th>Indication</th>
-<td>Beep sound</td>
-<td>Light</td>
-<td></td>
-<td></td>
-</tr>
-</table>
+
+![chart1](https://user-images.githubusercontent.com/46968935/52915079-afd72680-32f5-11e9-87d3-72c38ab293d3.PNG)
 
 ***
 
@@ -143,7 +108,8 @@ Design a beach cleaning robot which works on the surface of water and collects d
 * Conveyor belt to drag in waste
 * IR sensor
 
-![](https://user-images.githubusercontent.com/46897458/52895543-05221380-31e2-11e9-9418-128a75b87c4d.jpg)
+![new doc 2019-02-17 20 25 46_2](https://user-images.githubusercontent.com/46968935/52914987-9bdef500-32f4-11e9-9b8b-4d0d9bbd8457.jpg)
+
 
 ***
 
@@ -153,7 +119,8 @@ Design a beach cleaning robot which works on the surface of water and collects d
 * Single Propeller
 * Collecting waste with the help of Plates
 
-![img-20190213-wa0032](https://user-images.githubusercontent.com/46968935/52727817-08e44900-2fdc-11e9-97c0-0329bff231b5.jpg)
+![new doc 2019-02-17 20 25 46_1](https://user-images.githubusercontent.com/46968935/52914998-c5981c00-32f4-11e9-9347-cd8d0708861b.jpg)
+
 ***
 
 
@@ -161,7 +128,8 @@ Design a beach cleaning robot which works on the surface of water and collects d
 * Air Propellers
 * DC motor
 * Linkage Mechanism to collect the waste and store it into the waste mesh
-![img-20190213-wa0043](https://user-images.githubusercontent.com/46968935/52731483-d2123100-2fe3-11e9-92c6-2789bb1b0362.jpg)
+![new doc 2019-02-17 20 25 46_3](https://user-images.githubusercontent.com/46968935/52915008-e06a9080-32f4-11e9-9ab7-94230b21b28c.jpg)
+
 ***
 
 
@@ -170,7 +138,8 @@ Design a beach cleaning robot which works on the surface of water and collects d
 * Single Propeller
 * DC motor
 * Fishing net used as waste storage bin
-![img-20190213-wa0045](https://user-images.githubusercontent.com/46968935/52731485-d2aac780-2fe3-11e9-854e-d24059167e9a.jpg)
+![new doc 2019-02-17 20 25 46_4](https://user-images.githubusercontent.com/46968935/52915017-fd06c880-32f4-11e9-99d9-5b3123abbff9.jpg)
+
 ***
 
 
