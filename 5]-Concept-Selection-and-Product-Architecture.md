@@ -90,7 +90,12 @@
 ### System Interaction details table 
 ![s1](https://user-images.githubusercontent.com/46968935/52914593-58828780-32f0-11e9-8e45-aa5c089beb15.PNG)
 
-**Explanation:**
+**Explanation:** 
+* As the bot starts to move forward, it starts transferring wastes from the water body. Hence there is material interaction in the form of wastes between moving unit (Sub system 1) and Transferring unit (Sub System 2)
+* The Geometrical Dimensions of Storage bin and Moving unit is maintained.
+* There is transfer of electrical signals between the moving unit and collecting unit. 
+* The LED light informs the user that the bot is working at the moment. 
+* When the user is notified about the fully filled bin, the robot stops working and returns to the shore. 
 
 ![s2](https://user-images.githubusercontent.com/46968935/52914594-5ae4e180-32f0-11e9-8371-89111e5cd0b5.PNG)
 
