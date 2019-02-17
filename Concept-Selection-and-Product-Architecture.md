@@ -74,6 +74,8 @@
 </tr>
 </table>
 
+### Component hierarchy 
+![](https://user-images.githubusercontent.com/46897458/52912500-4563bd80-32d8-11e9-8d46-2cfdcebfab85.PNG)
 
 
 
