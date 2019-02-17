@@ -27,6 +27,9 @@
 </tr>
 </table>
 
+***
+
+
 ### PUGH Chart
 ![](https://user-images.githubusercontent.com/46897458/52910450-88fcfe00-32bd-11e9-89fb-c32ea601a4ee.PNG)
 
@@ -74,12 +77,34 @@
 </tr>
 </table>
 
+***
+
+
 ### Component hierarchy 
 ![](https://user-images.githubusercontent.com/46897458/52912500-4563bd80-32d8-11e9-8d46-2cfdcebfab85.PNG)
+
+***
 
 
 
 ### System Interaction details table 
+![s1](https://user-images.githubusercontent.com/46968935/52914593-58828780-32f0-11e9-8e45-aa5c089beb15.PNG)
+
+**Explanation:**
+
+![s2](https://user-images.githubusercontent.com/46968935/52914594-5ae4e180-32f0-11e9-8371-89111e5cd0b5.PNG)
+
+**Explanation:**
+
+![s3](https://user-images.githubusercontent.com/46968935/52914595-5d473b80-32f0-11e9-9496-59154c0b5e44.PNG)
+
+**Explanation:**
+
+![s4](https://user-images.githubusercontent.com/46968935/52914597-60dac280-32f0-11e9-8da5-a1dc783b9cb7.PNG)
+
+**Explanation:**
+
+
 
 ***
 
