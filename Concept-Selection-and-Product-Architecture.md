@@ -28,7 +28,7 @@
 </table>
 
 ### PUGH Chart
-![screenshot 2](https://user-images.githubusercontent.com/46897458/52896035-461d2680-31e8-11e9-9687-df5feb9f92bd.png)
+![](https://user-images.githubusercontent.com/46897458/52910450-88fcfe00-32bd-11e9-89fb-c32ea601a4ee.PNG)
 
 ***
 
