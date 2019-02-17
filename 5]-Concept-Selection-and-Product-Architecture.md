@@ -105,13 +105,14 @@
 ![s3](https://user-images.githubusercontent.com/46968935/52914595-5d473b80-32f0-11e9-9496-59154c0b5e44.PNG)
 
 **Explanation:**
-* The waste is being collected to the bin when it gets transferred from the water body to the bin. 
+* The waste is being stored to the bin when it gets transferred from the water body to the bin. 
 * When the bin is completely filled, a light is produced which notifies the user that the bin has to be emptied.
 
 ![s4](https://user-images.githubusercontent.com/46968935/52914597-60dac280-32f0-11e9-8da5-a1dc783b9cb7.PNG)
 
 **Explanation:**
-* 
+* A LED light is produced when the bot starts working.
+* Another Light notifies the user when the bin is completely filled. 
 
 
 
