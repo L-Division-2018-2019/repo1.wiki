@@ -109,6 +109,7 @@
 * When the bin is completely filled, a light is produced which notifies the user that the bin has to be emptied.
 
 
+![up](https://user-images.githubusercontent.com/46968935/52915504-e6fc0680-32fa-11e9-8f01-d01ce2885b21.PNG)
 
 **Explanation:**
 * A LED light is produced when the bot starts working.
