@@ -31,7 +31,7 @@
 
 
 ### PUGH Chart
-![](https://user-images.githubusercontent.com/46897458/52910450-88fcfe00-32bd-11e9-89fb-c32ea601a4ee.PNG)
+![pugh](https://user-images.githubusercontent.com/46897458/52935854-8a432f00-3380-11e9-9cad-65475d4d81ac.PNG)
 
 ***
 
