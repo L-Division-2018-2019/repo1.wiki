@@ -81,7 +81,7 @@
 
 
 ### Component hierarchy 
-![](https://user-images.githubusercontent.com/46897458/52912500-4563bd80-32d8-11e9-8d46-2cfdcebfab85.PNG)
+![component](https://user-images.githubusercontent.com/46897458/52934870-bb6e3000-337d-11e9-8a35-a586f0101f8c.PNG)
 
 ***
 
