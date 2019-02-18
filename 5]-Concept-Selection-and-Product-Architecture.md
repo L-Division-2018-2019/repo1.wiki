@@ -90,7 +90,8 @@
 
 
 ### System Interaction details table 
-![s1](https://user-images.githubusercontent.com/46968935/52914593-58828780-32f0-11e9-8e45-aa5c089beb15.PNG)
+![s1](https://user-images.githubusercontent.com/46968935/52946488-2463a100-339a-11e9-837a-30d1b7f63464.PNG)
+
 
 **Explanation:** 
 * As the bot starts to move forward, it starts transferring wastes from the water body. Hence there is material interaction in the form of wastes between moving unit (Sub system 1) and Transferring unit (Sub System 2)
@@ -99,19 +100,20 @@
 * The LED light informs the user that the bot is working at the moment. 
 * When the user is notified about the fully filled bin, the robot stops working and returns to the shore. 
 
-![s2](https://user-images.githubusercontent.com/46968935/52914594-5ae4e180-32f0-11e9-8371-89111e5cd0b5.PNG)
+![s2](https://user-images.githubusercontent.com/46968935/52946520-39403480-339a-11e9-8aef-45df74a9a2c7.PNG)
 
 **Explanation:**
 * The waste is being transferred to the bin by means of collecting plates.
 
-![s3](https://user-images.githubusercontent.com/46968935/52914595-5d473b80-32f0-11e9-9496-59154c0b5e44.PNG)
+![s3](https://user-images.githubusercontent.com/46968935/52946554-48bf7d80-339a-11e9-8120-48b00f4977e1.PNG)
+
 
 **Explanation:**
 * The waste is being stored to the bin when it gets transferred from the water body to the bin. 
 * When the bin is completely filled, a light is produced which notifies the user that the bin has to be emptied.
 
 
-![up](https://user-images.githubusercontent.com/46968935/52915504-e6fc0680-32fa-11e9-8f01-d01ce2885b21.PNG)
+![s4](https://user-images.githubusercontent.com/46968935/52946588-596ff380-339a-11e9-85a8-86e3170f06eb.PNG)
 
 **Explanation:**
 * A LED light is produced when the bot starts working.
