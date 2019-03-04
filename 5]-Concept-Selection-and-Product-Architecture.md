@@ -42,8 +42,8 @@
 
 
 ### Selected Design:
-**Design Idea 2** 
-![new doc 2019-02-17 20 25 46_1](https://user-images.githubusercontent.com/46968935/52914998-c5981c00-32f4-11e9-9347-cd8d0708861b.jpg)
+**Design Idea 3** 
+![new doc 2019-02-17 20 25 46_3](https://user-images.githubusercontent.com/46968935/52915008-e06a9080-32f4-11e9-9ab7-94230b21b28c.jpg)
 
 ***
 
