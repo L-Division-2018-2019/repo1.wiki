@@ -1,0 +1,15 @@
+### Working unit 
+![](https://user-images.githubusercontent.com/46897458/56469143-615c1a80-6453-11e9-88f5-6668463b84d3.PNG)
+ 
+![](https://user-images.githubusercontent.com/46897458/56469145-628d4780-6453-11e9-82cf-a365ac7b8909.png)
+
+### Transferring unit
+![](https://user-images.githubusercontent.com/46897458/56469161-9b2d2100-6453-11e9-920a-fc58dcd2c176.PNG)
+
+![](https://user-images.githubusercontent.com/46897458/56469162-9bc5b780-6453-11e9-8645-4604c92fe1e6.png)
+![](https://user-images.githubusercontent.com/46897458/56469144-61f4b100-6453-11e9-90b0-4dd7bbe8a4ad.PNG)
+### Collecting unit
+![](https://user-images.githubusercontent.com/46897458/56469198-024ad580-6454-11e9-89ec-e93d34cf7432.PNG)
+![](https://user-images.githubusercontent.com/46897458/56469199-02e36c00-6454-11e9-9ad8-a4529570ab57.PNG)
+### Indicating unit
+![](https://user-images.githubusercontent.com/46897458/56469212-31614700-6454-11e9-991f-8e3b7780e0f9.png)
