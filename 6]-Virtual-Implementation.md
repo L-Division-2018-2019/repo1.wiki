@@ -1,12 +1,46 @@
 ## **Working Unit**
-### Virtual Design of Working Unit
+### 3D Model
 ![](https://user-images.githubusercontent.com/46897458/56469143-615c1a80-6453-11e9-88f5-6668463b84d3.PNG)
 ### Flowchart of Working Unit
 ![](https://user-images.githubusercontent.com/46897458/56469145-628d4780-6453-11e9-82cf-a365ac7b8909.png)
 ### Circuit of working unit
 ![](https://user-images.githubusercontent.com/46897458/56859293-6f0b2600-69a6-11e9-8b4e-add6b83c1bb2.PNG)
+### Bill Of Materials
+<table style="Width:100%">
+<tr>
+<th>SL.no</th>
+<th>Part Name</th>
+<th>Material With which the part is made</th>
+<th>Description </th>
+<th>Quantity Required</th>
+<th>Fabrication Process</th>
+</tr>
+<tr>
+<th>1</th><td> Pipes</td><td>PVC</td><td>50mm*40mm</td><td>2</td><td>Cutting</td>
+</tr>
+<tr>
+<th>2</th><td>Caps</td><td>PVC</td><td>50mm</td><td>2</td><td>--</td>
+</tr>
+<tr>
+<th>3</th><td>Aluminum Angle</td><td>Aluminum</td><td>25cm</td><td>2</td><td>Cutting</td>
+</tr>
+<tr>
+<th>4</th><td>DC Motor</td><td>--</td><td>60 rpm</td><td>2</td><td>--</td>
+</tr>
+<tr>
+<th>5</th><td>Propeller</td><td>Plastic</td><td>55mm</td><td>2</td><td>--</td>
+</tr>
+<tr>
+<th>6</th><td>2 Channel relay</td>--<td>--</td><td>--</td><td>2</td><td>--</td>
+</tr>
+<tr>
+<th>7</th><td>Micro Controller</td>--<td>Arduino Mega 2560</td><td>--</td><td>1</td><td>--</td>
+</tr>
+<tr>
+<th>8</th><td>Battery</td><td>--</td><td>12v</td><td>1</td><td>--</td>
+</tr>
+</table>
 
-***
 
 ## **Transferring Unit**
 ### Virtual Design of Transferring unit
