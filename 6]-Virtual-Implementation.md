@@ -90,11 +90,30 @@
 ![](https://user-images.githubusercontent.com/46897458/56469198-024ad580-6454-11e9-89ec-e93d34cf7432.PNG)
 ### Virtual Design of Circuit Box
 ![](https://user-images.githubusercontent.com/46897458/56469199-02e36c00-6454-11e9-9ad8-a4529570ab57.PNG)
+### Bill Of Materials
+
+<table style="Width:100%">
+<tr>
+<th>SL.no</th>
+<th>Part Name</th>
+<th>Material With which the part is made</th>
+<th>Description </th>
+<th>Quantity Required</th>
+<th>Fabrication Process</th>
+</tr>
+<tr>
+<th>1</th><td> Bin </td><td>Aluminium</td><td>18cm*03cm</td><td>1</td><td>Bending</td>
+</tr>
+<tr>
+
+</table>
 
 ***
 
 ## **Indicating Unit**
-###Flowchart of Indicating Unit
+
+### Flowchart of Indicating Unit
+
 ![](https://user-images.githubusercontent.com/46897458/56469212-31614700-6454-11e9-991f-8e3b7780e0f9.png)
 ### Circuit diagram of Indicating Unit
 ![](https://user-images.githubusercontent.com/46897458/56469236-856c2b80-6454-11e9-8659-c592bafba69a.PNG)
