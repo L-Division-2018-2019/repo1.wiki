@@ -3,7 +3,7 @@
 1. Bin: Aluminium Sheet, Bending and Cutting.
 
 ## Interaction aspect details 
-The waste is being stored to the bin when it gets transferred from the water body to the bin.
+The waste is being stored in the bin when it gets transferred from the water body to the bin.
 
 When the bin is completely filled, a sound is produced which notifies the user that the bin has to be emptied.
 
