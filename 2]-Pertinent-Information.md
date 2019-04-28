@@ -13,7 +13,7 @@ A Robot is a machine that is programmed to perform complex series of actions aut
 
                                                    Fig 2. [3] 
 
-* The plastic in rivers and oceans is a complex problem in our eco-system. This situation is quiet disturbing and is needed to be solved. The plastic which is disposed into the water bodies is a great threat to the survival of many species of organisms as well as a threat to the man-kind as these waste produce toxic chemicals which makes the fresh water toxic as well.
+* The plastic in rivers and oceans is a complex problem in our eco-system. This situation is quiet disturbing and has to be solved. The plastic which is disposed into the water bodies is a great threat to the survival of many species of organisms as well as a threat to the man-kind as these waste produce toxic chemicals which makes the fresh water toxic as well.
  
 * In order to solve such a complex problem we need to
 
@@ -119,7 +119,7 @@ A DC motor is used that converts the energy supplied to it by the battery into a
 An ESC is used to control the speed of the motor and is also used to stop the moving boat.
 
 ### 5. A Robotic Arm:
-The arm can collect the waste off the surface of the water and put it back in the storage basket positioneed at the back of the boat with the help of a DC motor. [5]
+The arm can collect the waste off the surface of the water and put it back in the storage basket positioned at the back of the boat with the help of a DC motor. [5]
 
  
 ***
