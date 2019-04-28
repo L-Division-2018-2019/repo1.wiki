@@ -133,7 +133,7 @@
 <tr>
 <th>2</th><td>Buzzer</td><td>--</td><td>--</td><td>1</td><td>--</td>
 </tr>
-<tr>
 </table>
+
 ***
 
