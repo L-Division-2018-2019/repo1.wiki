@@ -7,4 +7,4 @@
 
 ***
 ### Circuit Diagram ## 
-![](https://user-images.githubusercontent.com/46968935/56798768-15cfb500-6835-11e9-8c24-5a78dbdad929.PNG)
+![](https://user-images.githubusercontent.com/46897458/56859364-1f792a00-69a7-11e9-95eb-eee08acc8c3e.PNG)
