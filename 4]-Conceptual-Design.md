@@ -88,7 +88,7 @@ Design a beach cleaning robot which works on the surface of water and collects d
 
 ## Glass box representation
 
-![](https://user-images.githubusercontent.com/46897458/52759713-eb8e9980-3032-11e9-9901-ae2f38f0edfe.png)
+![tempsnip](https://user-images.githubusercontent.com/46897458/56863288-41d46d00-69d2-11e9-9dea-fa48d61022f6.png)
 ***
 
 
