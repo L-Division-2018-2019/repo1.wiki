@@ -5,7 +5,9 @@
 ![](https://user-images.githubusercontent.com/46897458/56469145-628d4780-6453-11e9-82cf-a365ac7b8909.png)
 ### Circuit of working unit
 ![](https://user-images.githubusercontent.com/46897458/56859293-6f0b2600-69a6-11e9-8b4e-add6b83c1bb2.PNG)
+
 ### Bill Of Materials
+
 <table style="Width:100%">
 <tr>
 <th>SL.no</th>
@@ -49,6 +51,37 @@
 ![](https://user-images.githubusercontent.com/46897458/56469162-9bc5b780-6453-11e9-8645-4604c92fe1e6.png)
 ### Circuit Diagram of Transferring Unit
 ![](https://user-images.githubusercontent.com/46897458/56859293-6f0b2600-69a6-11e9-8b4e-add6b83c1bb2.PNG)
+### Bill Of Materials
+
+<table style="Width:100%">
+<tr>
+<th>SL.no</th>
+<th>Part Name</th>
+<th>Material With which the part is made</th>
+<th>Description </th>
+<th>Quantity Required</th>
+<th>Fabrication Process</th>
+</tr>
+<tr>
+<th>1</th><td> C channel </td><td>Aluminium</td><td>18cm*03cm</td><td>2</td><td>Cutting</td>
+</tr>
+<tr>
+<th>2</th><td>Mesh</td><td>Aluminium</td><td>18cm*10cm</td><td>1</td><td>Bending</td>
+</tr>
+<tr>
+<th>3</th><td>2 Channel Relay</td><td>--</td><td>--</td><td>2</td><td>--</td>
+</tr>
+<tr>
+<th>4</th><td>DC Motor</td><td>--</td><td>60 rpm</td><td>2</td><td>--</td>
+</tr>
+<tr>
+<th>5</th><td>Micro Controller</td>--<td>Arduino Mega 2560</td><td>--</td><td>1</td><td>--</td>
+</tr>
+<tr>
+<th>6</th><td>Battery</td><td>--</td><td>12v</td><td>1</td><td>--</td>
+</tr>
+</table>
+
 
 ***
 
