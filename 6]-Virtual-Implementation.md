@@ -1,5 +1,5 @@
-## **Working Unit**
-### 3D Model
+## **1) Working Unit**
+### 3D Model of Working Unit
 ![](https://user-images.githubusercontent.com/46897458/56469143-615c1a80-6453-11e9-88f5-6668463b84d3.PNG)
 ### Flowchart of Working Unit
 ![](https://user-images.githubusercontent.com/46897458/56469145-628d4780-6453-11e9-82cf-a365ac7b8909.png)
@@ -7,7 +7,7 @@
 ![](https://user-images.githubusercontent.com/46897458/56859293-6f0b2600-69a6-11e9-8b4e-add6b83c1bb2.PNG)
 
 ### Bill Of Materials
-
+<table>
 <table style="Width:100%">
 <tr>
 <th>SL.no</th>
@@ -33,19 +33,20 @@
 <th>5</th><td>Propeller</td><td>Plastic</td><td>55mm</td><td>2</td><td>--</td>
 </tr>
 <tr>
-<th>6</th><td>2 Channel relay</td>--<td>--</td><td>--</td><td>2</td><td>--</td>
+<th>6</th><td>2 Channel relay</td><td>--</td><td>--</td><td>2</td><td>--</td>
 </tr>
 <tr>
-<th>7</th><td>Micro Controller</td>--<td>Arduino Mega 2560</td><td>--</td><td>1</td><td>--</td>
+<th>7</th><td>Micro Controller</td><td>Arduino Mega 2560</td><td>--</td><td>1</td><td>--</td>
 </tr>
 <tr>
 <th>8</th><td>Battery</td><td>--</td><td>12v</td><td>1</td><td>--</td>
 </tr>
 </table>
 
+***
 
-## **Transferring Unit**
-### Virtual Design of Transferring unit
+## **2) Transferring Unit**
+### 3D Model of Transferring unit
 ![](https://user-images.githubusercontent.com/46897458/56469161-9b2d2100-6453-11e9-920a-fc58dcd2c176.PNG)
 ### Flowchart of Transferring Unit
 ![](https://user-images.githubusercontent.com/46897458/56469162-9bc5b780-6453-11e9-8645-4604c92fe1e6.png)
@@ -85,8 +86,8 @@
 
 ***
 
-## **Collecting Unit**
-### Virtual Design of Collecting Unit
+## **3) Collecting Unit**
+### 3D Model of Collecting Unit
 ![](https://user-images.githubusercontent.com/46897458/56469198-024ad580-6454-11e9-89ec-e93d34cf7432.PNG)
 ### Virtual Design of Circuit Box
 ![](https://user-images.githubusercontent.com/46897458/56469199-02e36c00-6454-11e9-9ad8-a4529570ab57.PNG)
@@ -110,7 +111,7 @@
 
 ***
 
-## **Indicating Unit**
+## **4) Indicating Unit**
 
 ### Flowchart of Indicating Unit
 
@@ -132,7 +133,7 @@
 <th>1</th><td> Ultrasonic sensor </td>--<td>--</td><td>--</td><td>1</td><td>--</td>
 </tr>
 <tr>
-<th>2</th><td>Buzzer</td><td>--</td>--<td>--</td><td>1</td><td>--</td>
+<th>2</th><td>Buzzer</td><td>--</td><td>--</td><td>1</td><td>--</td>
 </tr>
 <tr>
 </table>
