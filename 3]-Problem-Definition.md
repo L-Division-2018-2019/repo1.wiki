@@ -161,7 +161,7 @@ Design a beach cleaning robot which works on the surface of water and collects d
 
 ***
 ## Problem Definition Version 1.2
-Design a beach cleaning robot which works on the surface of water and collects different kinds of wastes such as plastics,food waste , crop debris etc and stores in a bin. The weight of the robot should not exceed a weight of 3 kg and should cost in the range of Rs 4000-5000. The robot should not have any kind of human interference such as disturbing the robot while the robot is working. Also, the robot should not have any leakages and must work for 2-3 hours before undumping the waste collected by it.
+Design a beach cleaning robot which works on the surface of water and collects different kinds of wastes such as plastics, food waste, crop debris etc and stores in a bin. The weight of the robot should not exceed a weight of 3 kg and should cost in the range of Rs 4000-5000. The robot should not have any kind of human interference such as disturbing the robot while the robot is working. Also, the robot should not have any leakages and must work for 2-3 hours before undumping the waste collected by it.
 
 ***
 
