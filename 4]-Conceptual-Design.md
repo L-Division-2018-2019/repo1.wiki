@@ -96,7 +96,7 @@ Design a beach cleaning robot which works on the surface of water and collects d
 
 ### Morphological Chart
 
-![chart1](https://user-images.githubusercontent.com/46968935/52915079-afd72680-32f5-11e9-87d3-72c38ab293d3.PNG)
+![morpho](https://user-images.githubusercontent.com/46968935/56863152-8fe87100-69d0-11e9-8a10-8f71e37f11d4.png)
 
 ***
 
