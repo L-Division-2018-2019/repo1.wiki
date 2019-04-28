@@ -4,4 +4,7 @@
 2. Collecting Part: Aluminium Sheet, Drilling [To make a mesh]
 3. String tubes: To connect C-channel and the collecting part.
 
+## Interaction aspect details
+The waste is being transferred to the bin by means of aluminium mesh.
+
 ![](https://user-images.githubusercontent.com/46968935/56859951-05dbe080-69af-11e9-8468-369b49e03aec.jpg)
