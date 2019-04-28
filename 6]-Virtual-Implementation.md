@@ -128,7 +128,7 @@
 <th>Fabrication Process</th>
 </tr>
 <tr>
-<th>1</th><td> Ultrasonic sensor </td><td>--</td><td>--</td><td>1</td><td>--</td>
+<th>1</th><td> Ultrasonic sensor </td><td>--</td><td>HC-SR04</td><td>1</td><td>--</td>
 </tr>
 <tr>
 <th>2</th><td>Buzzer</td><td>--</td><td>--</td><td>1</td><td>--</td>
