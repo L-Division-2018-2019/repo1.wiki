@@ -97,28 +97,25 @@
 **Explanation:** 
 * As the bot starts to move forward, it starts transferring wastes from the water body. Hence there is material interaction in the form of wastes between moving unit (Sub system 1) and Transferring unit (Sub System 2)
 * The Geometrical Dimensions of Storage bin and Moving unit is maintained.
-* There is transfer of electrical signals between the moving unit and collecting unit. 
-* The LED light informs the user that the bot is working at the moment. 
-* When the user is notified about the fully filled bin, the robot stops working and returns to the shore. 
+
 
 ![s2](https://user-images.githubusercontent.com/46968935/52946520-39403480-339a-11e9-8aef-45df74a9a2c7.PNG)
 
 **Explanation:**
-* The waste is being transferred to the bin by means of collecting plates.
+* The waste is being transferred to the bin by means of mesh.
 
 ![s3](https://user-images.githubusercontent.com/46968935/52946554-48bf7d80-339a-11e9-8120-48b00f4977e1.PNG)
 
 
 **Explanation:**
 * The waste is being stored to the bin when it gets transferred from the water body to the bin. 
-* When the bin is completely filled, a light is produced which notifies the user that the bin has to be emptied.
+* When the bin is completely filled, a sound is produced which notifies the user that the bin has to be emptied.
 
 
 ![s4](https://user-images.githubusercontent.com/46968935/52946588-596ff380-339a-11e9-85a8-86e3170f06eb.PNG)
 
 **Explanation:**
-* A LED light is produced when the bot starts working.
-* Another Light notifies the user when the bin is completely filled. 
+* A sound notifies the user when the bin is completely filled. 
 
 
 
