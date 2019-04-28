@@ -17,7 +17,7 @@
 <th>Fabrication Process</th>
 </tr>
 <tr>
-<th>1</th><td> Pipes</td><td>PVC</td><td>50mm*40mm</td><td>2</td><td>Cutting</td>
+<th>1</th><td> Pipes</td><td>PVC</td><td>50mmx40mm</td><td>2</td><td>Cutting</td>
 </tr>
 <tr>
 <th>2</th><td>Caps</td><td>PVC</td><td>50mm</td><td>2</td><td>--</td>
@@ -63,10 +63,10 @@
 <th>Fabrication Process</th>
 </tr>
 <tr>
-<th>1</th><td> C channel </td><td>Aluminium</td><td>18cm*03cm</td><td>2</td><td>Cutting</td>
+<th>1</th><td> C channel </td><td>Aluminium</td><td>18cmx03cm</td><td>2</td><td>Cutting</td>
 </tr>
 <tr>
-<th>2</th><td>Mesh</td><td>Aluminium</td><td>18cm*10cm</td><td>1</td><td>Bending</td>
+<th>2</th><td>Mesh</td><td>Aluminium</td><td>18cmx10cm</td><td>1</td><td>Bending</td>
 </tr>
 <tr>
 <th>3</th><td>2 Channel Relay</td><td>--</td><td>--</td><td>2</td><td>--</td>
@@ -102,7 +102,7 @@
 <th>Fabrication Process</th>
 </tr>
 <tr>
-<th>1</th><td> Bin </td><td>Aluminium</td><td>25cm*20cm</td><td>1</td><td>Bending</td>
+<th>1</th><td> Bin </td><td>Aluminium</td><td>25cmx20cm</td><td>1</td><td>Bending</td>
 </tr>
 <tr>
 </table>
