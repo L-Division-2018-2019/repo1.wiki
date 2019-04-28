@@ -10,6 +10,7 @@ As the bot starts to move forward, it starts transferring wastes from the water 
 
 
 
+
 ![IMG_20190428_113835](https://user-images.githubusercontent.com/46968935/56859784-65d18780-69ad-11e9-8a62-1a696a578920.jpg)
 
 
