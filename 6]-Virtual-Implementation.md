@@ -102,7 +102,7 @@
 <th>Fabrication Process</th>
 </tr>
 <tr>
-<th>1</th><td> Bin </td><td>Aluminium</td><td>18cm*03cm</td><td>1</td><td>Bending</td>
+<th>1</th><td> Bin </td><td>Aluminium</td><td>25cm*20cm</td><td>1</td><td>Bending</td>
 </tr>
 <tr>
 
