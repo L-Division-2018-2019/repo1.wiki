@@ -3,6 +3,8 @@
 ![](https://user-images.githubusercontent.com/46897458/56469143-615c1a80-6453-11e9-88f5-6668463b84d3.PNG)
 ### Flowchart of Working Unit
 ![](https://user-images.githubusercontent.com/46897458/56469145-628d4780-6453-11e9-82cf-a365ac7b8909.png)
+### Circuit of working unit
+![](https://user-images.githubusercontent.com/46897458/56859293-6f0b2600-69a6-11e9-8b4e-add6b83c1bb2.PNG)
 
 ***
 
@@ -12,7 +14,7 @@
 ### Flowchart of Transferring Unit
 ![](https://user-images.githubusercontent.com/46897458/56469162-9bc5b780-6453-11e9-8645-4604c92fe1e6.png)
 ### Circuit Diagram of Transferring Unit
-![](https://user-images.githubusercontent.com/46968935/56798793-27b15800-6835-11e9-94ff-28a69f9fec86.PNG)
+![](https://user-images.githubusercontent.com/46897458/56859293-6f0b2600-69a6-11e9-8b4e-add6b83c1bb2.PNG)
 
 ***
 
