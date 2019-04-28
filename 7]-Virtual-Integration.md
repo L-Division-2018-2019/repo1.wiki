@@ -52,7 +52,7 @@
 <th>11</th><td> Bin </td><td>Aluminium</td><td>25cm*20cm</td><td>1</td><td>Bending</td>
 </tr>
 <tr>
-<th>12</th><td> Ultrasonic sensor </td>--<td>HC SR-04</td><td>--</td><td>1</td><td>--</td>
+<th>12</th><td> Ultrasonic sensor </td><td>--</td><td>HC SR-04</td><td>1</td><td>--</td>
 </tr>
 <tr>
 <th>13</th><td>Buzzer</td><td>--</td>--<td>--</td><td>1</td><td>--</td>
