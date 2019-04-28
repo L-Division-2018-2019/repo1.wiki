@@ -117,3 +117,22 @@
 ![](https://user-images.githubusercontent.com/46897458/56469212-31614700-6454-11e9-991f-8e3b7780e0f9.png)
 ### Circuit diagram of Indicating Unit
 ![](https://user-images.githubusercontent.com/46897458/56469236-856c2b80-6454-11e9-8659-c592bafba69a.PNG)
+### Bill Of Materials
+
+<table style="Width:100%">
+<tr>
+<th>SL.no</th>
+<th>Part Name</th>
+<th>Material With which the part is made</th>
+<th>Description </th>
+<th>Quantity Required</th>
+<th>Fabrication Process</th>
+</tr>
+<tr>
+<th>1</th><td> Ultrasonic sensor </td>--<td>--</td><td>--</td><td>1</td><td>--</td>
+</tr>
+<tr>
+<th>2</th><td>Buzzer</td><td>--</td>--<td>--</td><td>1</td><td>--</td>
+</tr>
+<tr>
+</table>
