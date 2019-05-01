@@ -1,9 +1,9 @@
-## **1) Working Unit**
-### 3D Model of Working Unit:
+## **1) Moving Unit**
+### 3D Model of Moving Unit:
 ![](https://user-images.githubusercontent.com/46897458/56469143-615c1a80-6453-11e9-88f5-6668463b84d3.PNG)
-### Flowchart of Working Unit:
+### Flowchart of Moving Unit:
 ![](https://user-images.githubusercontent.com/46897458/56469145-628d4780-6453-11e9-82cf-a365ac7b8909.png)
-### Circuit of working unit:
+### Circuit of Moving unit:
 ![](https://user-images.githubusercontent.com/46897458/56859293-6f0b2600-69a6-11e9-8b4e-add6b83c1bb2.PNG)
 ### Bill Of Materials:
 <table>
